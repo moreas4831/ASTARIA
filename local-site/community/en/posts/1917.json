@@ -1,0 +1,24 @@
+{
+  "id": "1917",
+  "title": "12 Ways to Improve Database Performance",
+  "author": "CodingInsights",
+  "date": "12-21",
+  "time": "10:04",
+  "tags": [
+    "backend",
+    "database"
+  ],
+  "views": 8,
+  "body": "🚨 Database slowing down? Is your first move to add more servers?\n\nOur team used to make the same mistake. Every time traffic grew, we added servers, and our infrastructure costs snowballed.\n\nBut there are more ways than you'd think to improve database performance without spending money.\n\nToday, I'm sharing 12 ways that our team actually put into practice.\n\n🔍 Query optimization\n\n1. Find slow queries and optimize them.\n2. Minimize unnecessary JOINs.\n3. Query only the data you need.\n\n📊 Index optimization\n\n4. Add indexes to frequently queried columns.\n5. Remove unnecessary indexes.\n6. Check that your indexes are being used properly.\n\n⚡ Caching strategy\n\n7. Cache frequently used data.\n8. Set cache expiration times that suit your data.\n9. Check your cache performance regularly.\n\n🛠️ Infrastructure optimization\n\n10. Adjust the size of your connection pool.\n11. Monitor CPU and memory usage.\n12. Add more servers.\n\n📈 The results\n\nAfter applying these one by one, our team cut its average response time from 3.2 seconds to 0.4 seconds.\n\nWe saw the most dramatic improvement in the final step.\n\nStart applying them one at a time today! 😊",
+  "bold": [
+    "Database slowing down? Is your first move to add more servers?",
+    "12 ways",
+    "🔍 Query optimization",
+    "📊 Index optimization",
+    "⚡ Caching strategy",
+    "🛠️ Infrastructure optimization",
+    "📈 The results",
+    "from 3.2 seconds to 0.4 seconds"
+  ],
+  "comments": []
+}

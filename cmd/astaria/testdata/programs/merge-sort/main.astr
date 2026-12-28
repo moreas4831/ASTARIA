@@ -1,0 +1,9 @@
+# Sort these numbers and print one per line
+
+# Skills
+- [sort](MergeSort.astr)
+
+# Instructions
+Let `input` be [8, 3, 5, 1, 9].
+For each `number` in $sort.MergeSort(input)$:
+    - Print `number`.

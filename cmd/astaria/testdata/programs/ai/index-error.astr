@@ -1,0 +1,4 @@
+# Who's next in line?
+
+Let `queue` be ["Alice", "Bob"].
+Please print $queue[2]$.

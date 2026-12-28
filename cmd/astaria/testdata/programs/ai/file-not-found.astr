@@ -1,0 +1,7 @@
+# Read the minutes from the meeting we cancelled
+
+# References
+- files
+
+# Instructions
+Perform $files.readText("astaria-cancelled-meeting/minutes.txt")$.

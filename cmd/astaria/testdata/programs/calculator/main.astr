@@ -1,0 +1,10 @@
+# Skills
+- [square](square/geometry.astr)
+- [rectangle](rectangle/geometry.astr)
+
+# Instructions
+Let `squareArea` be $square.Area(5)$.
+Let `rectangleArea` be $rectangle.Area(6, 4)$.
+
+Print "Square: ", `squareArea`.
+Print "Rectangle: ", `rectangleArea`.

@@ -1,0 +1,5 @@
+Let `n` be 3.
+While `n` is greater than 0:
+  Print `n`.
+  Subtract 1 from `n`.
+Print "Done".

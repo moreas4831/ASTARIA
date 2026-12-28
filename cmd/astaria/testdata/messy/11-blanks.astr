@@ -1,0 +1,4 @@
+let total be
+repeat times:
+  add 5 to total
+print total

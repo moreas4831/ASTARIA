@@ -1,0 +1,7 @@
+let score be 92
+if score >= 90
+  print "Excellent"
+else if score >= 60
+  print "Pass"
+else
+  print "Retake"

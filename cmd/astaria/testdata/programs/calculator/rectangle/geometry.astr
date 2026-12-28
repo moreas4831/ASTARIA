@@ -1,0 +1,3 @@
+Task: Area
+    Inputs: `width`, `height`
+    Return $width * height$.

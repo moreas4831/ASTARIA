@@ -1,0 +1,3 @@
+Let `stock` be {"apple": 3, "pear": 0}.
+For each `name` and `count` in `stock`:
+  Print `name`, ": ", `count`.

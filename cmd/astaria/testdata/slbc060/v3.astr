@@ -1,0 +1,8 @@
+Task: Echo
+    Inputs: `x`
+    Return `x`.
+
+Start $Echo("완료")$ as `job`.
+Let `results` be $waitForResults(job)$.
+If $results[0].status$ is one of ["succeeded", "failed"]:
+    Print $results[0].status$, " ", $results[0].value$.

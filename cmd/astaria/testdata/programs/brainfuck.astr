@@ -1,0 +1,99 @@
+# Run a Brainfuck program
+
+# Context
+
+## `hello`
+> ++++++++[>++++[>++>+++>+++>+<<<<-]>+>+>->>+[<]<-]
+> >>.>---.+++++++..+++.>>.<-.<.+++.------.--------.>>+.
+
+# Instructions
+
+Define BracketError as a type of ValueError.
+
+Struct: Machine
+    - `tape`, defaulting to [0]
+    - `pointer`: Integer, defaulting to 0
+    - `output`: String, defaulting to ""
+    Constraints:
+        At all times:
+            - `pointer` must be at least 0.
+
+Task: MatchBrackets
+    Inputs: `code`
+    Let `waiting` be [].
+    Let `pairs` be {}.
+    Let `position` be 0.
+    For each `symbol` in `code`:
+        If `symbol` is equal to "[":
+            Append `position` to `waiting`.
+        Otherwise, if `symbol` is equal to "]":
+            If `waiting` is empty:
+                Raise BracketError with "Nothing opens the ] at ${position}.".
+            Let `start` be $waiting[-1]$.
+            Remove $waiting[-1]$.
+            Set $pairs[start]$ to `position`.
+            Set $pairs[position]$ to `start`.
+        Add 1 to `position`.
+    If `waiting` is not empty:
+        Raise BracketError with "Nothing closes the [ at ${waiting[-1]}.".
+    Return `pairs`.
+    Examples:
+        - Input: "+-"
+          Output: {}
+        - Input: "[[]]"
+          Output: {1: 2, 2: 1, 0: 3, 3: 0}
+
+Task: Letter
+    Inputs: `number`
+    Let `letters` be " !""#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~".
+    If `number` is between 32 and 126:
+        Return $letters[number - 32]$.
+    If `number` is equal to 10:
+        Return with escapes "\n".
+    Return "?".
+
+Task: Execute
+    Inputs: `code`, `input` defaulting to []
+    Let `pairs` be $MatchBrackets(code)$.
+    Let `machine` be $Machine()$.
+    Let `next` be 0.
+    Let `read` be 0.
+    While `next` is less than the length of `code`:
+        Let `cell` be $machine.tape[machine.pointer]$.
+        Depending on $code[next]$:
+            ">":
+                Add 1 to $machine.pointer$.
+                If $machine.pointer$ is equal to the length of $machine.tape$:
+                    Append 0 to $machine.tape$.
+            "<": Subtract 1 from $machine.pointer$.
+            "+": Set $machine.tape[machine.pointer]$ to $(cell + 1) % 256$.
+            "-": Set $machine.tape[machine.pointer]$ to $(cell - 1) % 256$.
+            ".": Set $machine.output$ to $machine.output + Letter(cell)$.
+            ",":
+                If `read` is less than the length of `input`:
+                    Set $machine.tape[machine.pointer]$ to $input[read]$.
+                    Add 1 to `read`.
+                Otherwise:
+                    Set $machine.tape[machine.pointer]$ to 0.
+            "[":
+                If `cell` is equal to 0, set `next` to $pairs[next]$.
+            "]":
+                If `cell` is not equal to 0, set `next` to $pairs[next]$.
+        Add 1 to `next`.
+    Return $machine.output$.
+    Examples:
+        - Input: "++++++[>++++++++<-]>+.", []
+          Output: "1"
+        - Input: ",.,.", [72, 105]
+          Output: "Hi"
+        - Input: ",[.,]", [65, 66]
+          Output: "AB"
+
+Print $Execute(hello)$.
+For each `broken` in ["[+", "+]", "<"]:
+    Try:
+        Print $Execute(broken)$.
+    Catch BracketError as `error`:
+        Print "Brackets: ", $error.message$.
+    Catch InvariantError:
+        Print "The pointer left the tape.".

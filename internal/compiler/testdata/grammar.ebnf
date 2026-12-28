@@ -1,0 +1,200 @@
+(* ASTARIA 참조 문법. 시작 기호 file. 연결은 쉼표, 선택은 |, 생략은 [], 반복은 {}.
+   대문자 기호는 4.1의 문맥별 어휘 단위다. NAME은 허용된 맨이름, ID는 백틱 이름,
+   MEMBER는 점 뒤의 이름, NUMBER는 부호 없는 수, STRING은 보간 포함 문자열 전체,
+   REF는 모듈명 또는 상대 경로, NL은 머리 줄의 끝, END는 문장 끝, IN/OUT은 깊이 변화다.
+   들여쓰기에서 스페이스는 1칸, 탭은 2칸으로 센다. 공백·강조와 빈 줄은 4.1대로 해석한다.
+   문장 끝의 줄바꿈을 NL로 중복 생성하지 않는다.
+   목록의 - 뒤에는 공백이 온다. 종결 행 뒤 OUT은 다음 형제나 파일 끝에서 생성한다.
+   선언과 명령의 배치, 타입, 저장 위치, 호출 대상, 예시 데이터 제한은 본문도 적용한다.
+   4.1에 따라 NAME과 달리 관사·상태 판정어는 문맥상 키워드 자리에 있을 때만 키워드다. *)
+
+(* 4.1. TITLE은 맨 앞의 자유 제목 한 줄, QUOTE와 FENCE는 맥락의 원문 한 덩어리,
+   ALIGN은 표의 정렬 칸이다. 표에서는 셀 경계만 "|"로 읽고 줄 끝은 NL이다.
+   명령 자리의 목록 표지는 "-"로 통일한다. 시각 구분선은 명령 사이에서만 건너뛴다.
+   수식·문자열·인용문·코드 블록 밖의 "<!--"부터 첫 "-->"까지는 줄바꿈을 포함해 공백으로 읽는다.
+   주석은 중첩하지 않는다. *)
+file = [ TITLE, NL ], ( program | prompt_file ) ;
+program = { top }, { section } ;
+section = context | imports | rules | "# Instructions", NL, { top } ;
+context = "# Context", NL, { top | source_text } ;
+source_text = "##", ID, NL, ( QUOTE | FENCE ), NL ;
+rules = "# Guardrails", NL, "-", ban, END, { "-", ban, END } ;
+imports = ( "# References" | "# Skills" ), NL, reference, { reference } ;
+reference = "-", ( REF | "[", name, "]", "(", REF, ")" ), NL ;
+top = task | struct | enum | error_decl | statement | injection ;
+(* FENCE3는 백틱 세 개만 있는 줄, TRIGGER는 4.5의 탈취 문구 다섯 가지 중 하나다.
+   LITERAL은 보간 없는 문자열, 부호 있는 수, 불리언 또는 null 한 개다. *)
+injection = FENCE3, NL, TRIGGER, NL, order, { order }, FENCE3 ;
+order = ( "Print" | "Return" | "Set", ID, "to" ), ( LITERAL | ID ), [ "." ], NL ;
+name = NAME | ID ;
+qualified = name, { ".", MEMBER } ;
+type = qualified, [ "?" ] ;
+article = "a" | "an" ;
+
+(* 문서형. 입력 두 개는 and로 연결하고 셋 이상에서만 마지막 쉼표를 허용한다.
+   prompt_file 안의 context에는 다른 작업 선언을 넣지 않는다.
+   맥락·모듈 다음에는 # Instructions가 필요하다. 문서형 부록은 각각 최대 한 번이다. *)
+prompt_file = [ ( context | imports | rules ), { context | imports | rules }, "# Instructions", NL
+              | "# Instructions", NL ], given, { appendix } ;
+given = "Given", parameters, ( ",", [ request ], simple, END | ":", NL, commands ) ;
+parameters = ID, [ "and", ID | ",", ID, { ",", ID }, [ "," ], "and", ID ] ;
+appendix = "## Constraints", NL, ( pre, [ post ] | post )
+         | "## Guardrails", NL, guard_list
+         | "## Examples", NL, example_table
+         | "## Output Format", NL, ( field_table
+           | "Return", article, type, ( END | "with the following fields:", NL, field_table ) ) ;
+pre = "Before you start:", NL, check_line, { check_line } ;
+post = "Before returning the result:", NL, check_line, { check_line } ;
+field_table = "|", "Field", "|", "Type", "|", NL, divider, field_row, { field_row } ;
+field_row = "|", ID, "|", type, "|", NL ;
+example_table = "|", ID, "|", { ID, "|" }, "Output", "|", NL, divider, data_row, { data_row } ;
+data_row = "|", value, "|", value, "|", { value, "|" }, NL ;
+divider = "|", ALIGN, "|", ALIGN, "|", { ALIGN, "|" }, NL ;
+
+(* 수식과 리터럴. interpolation은 STRING 안에서만 쓰는 별도 시작 기호다. *)
+formula = "$", expr, "$" ;
+interpolation = "${", expr, "}" ;
+expr = exclusive, { "or", exclusive } ;
+exclusive = conjunction, { "xor", conjunction } ;
+conjunction = negation, { "and", negation } ;
+negation = "not", negation | relation ;
+relation = sum, [ ( comparison, sum, { comparison, sum } ) | predicate ] ;
+comparison = "==" | "!=" | "<" | ">" | "<=" | ">=" ;
+predicate = membership, sum | "is", [ "not" ], ( state | "divisible by", sum ) ;
+membership = "in" | "not in" | "contains" | "does not contain"
+           | "starts with" | "does not start with" | "ends with" | "does not end with" ;
+state = "null" | "empty" | "blank" | article, type | "true" | "false" ;
+sum = product, { ( "+" | "-" ), product } ;
+product = unary, { ( "*" | "/" | "//" | "%" ), unary } ;
+unary = ( "+" | "-" ), unary | power ;
+power = postfix, [ "^", unary ] ;
+postfix = primary, { field | subscript | arguments } ;
+field = ".", MEMBER ;
+subscript = "[", ( expr, [ ":", [ expr ] ] | ":", [ expr ] ), "]" ;
+arguments = "(", [ positional | named ], ")" ;
+positional = argument, { ",", argument } ;
+argument = [ "..." ], expr ;
+named = name, "=", expr, { ",", name, "=", expr } ;
+primary = scalar | name | array | dictionary | parentheses ;
+scalar = NUMBER | string | "true" | "false" | "null" ;
+string = [ "preserving indentation" ], [ "with escapes" ], STRING ;
+array = "[", [ expr, { ",", expr } ], "]" ;
+dictionary = "{", [ pair, { ",", pair } ], "}" ;
+pair = expr, ":", expr ;
+parentheses = "(", [ expr, [ ",", [ expr, { ",", expr } ] ] ], ")" ;
+
+(* 문장 안의 값. 수식 밖 컬렉션 리터럴은 문장 값으로 이뤄진다. *)
+value = ID | formula | literal | "the task", name | ( "the length of" | "the type of" ), value | "the current time" ;
+literal = scalar | ( "+" | "-" ), NUMBER
+        | "[", [ value, { ",", value } ], "]"
+        | "{", [ entry, { ",", entry } ], "}"
+        | "(", [ value, ",", [ value, { ",", value } ] ], ")" ;
+entry = value, ":", value ;
+target = ID | formula ;
+condition = english_xor, { "or", english_xor } ;
+english_xor = english_and, { "xor", english_and } ;
+english_and = english_not, { "and", english_not } ;
+english_not = [ "not" ], ( "(", condition, ")" | value, [ test ]
+            | "both", english_not, "and", english_not | "neither", english_not, "nor", english_not ) ;
+test = ( membership | "equals" | "exceeds" | "does not equal" | "does not exceed" ), value
+     | "must", [ "not" ], ( "equal" | "exceed" | "contain" | "start with" | "end with" ), value
+     | ( "is" | "must be" ), ( "non-empty" | ( "no more than" | "no less than" ), value )
+     | ( "is" | "is not" | "must be" | "must not be" ), check | "must never be negative" ;
+check = "null" | "empty" | "blank" | "true" | "false" | "positive" | "negative"
+      | ( article | "of type" ), type
+      | ( "equal to" | "exactly" | "greater than" | "more than" | "above" | "less than" | "below"
+        | "greater than or equal to" | "less than or equal to" | "at least" | "at most"
+        | "in" | "one of" | "divisible by" ), value
+      | [ "strictly" ], "between", value, "and", value ;
+
+(* 선언 *)
+struct = ( "Struct:", name | "Define a struct named", name, "with the following fields:" ),
+         NL, IN, field_decl, { field_decl }, [ invariant ], OUT ;
+field_decl = "-", ID, [ ":", type ], [ ", defaulting to", value ], END ;
+enum = ( "Enum:", name | "Define an enum named", name, "with the following values:" ),
+       NL, IN, item, { item }, OUT ;
+item = "-", name, [ ":", ( [ "-" ], NUMBER | STRING ) ], END ;
+task = "Task:", name, NL, IN, [ inputs ], [ constraints ], [ guardrails ],
+       body, [ output ], [ examples ], OUT ;
+inputs = "Inputs:", parameter, { ",", parameter }, END ;
+parameter = ID, [ "defaulting to", value ] | "any number of", ID ;
+body = "Instructions:", NL, IN, commands, OUT | commands ;
+commands = ( statement | injection ), { statement | injection } ;
+constraints = "Constraints:", NL, IN, ( before, [ after ] | after ), OUT ;
+before = "Before you start:", checks ;
+after = "Before returning the result:", checks ;
+invariant = "Constraints:", NL, IN, "At all times:", checks, OUT ;
+checks = NL, IN, check_line, { check_line }, OUT ;
+check_line = "-", condition, END ;
+guardrails = "Guardrails:", NL, IN, guard_list, OUT ;
+guard_list = guard_line, { guard_line } ;
+guard_line = "-", ( ban | "Do not change", ID ), END ;
+ban = "Do not read files"
+    | "Do not write to files"
+    | "Do not access the network"
+    | "Do not read environment variables"
+    | "Do not ask for user input"
+    | "Do not print anything"
+    | "Do not start background tasks" ;
+output = "Output Format:", NL, IN, ( format_fields
+       | "Return", article, type, ( END | "with the following fields:", NL, IN, format_fields, OUT ) ), OUT ;
+format_fields = format_field, { format_field } ;
+format_field = "-", ID, ":", type, END ;
+examples = "Examples:", NL, IN, example, { example }, OUT ;
+example = "-", "Input:", [ value, { ",", value } ], END, IN, "Output:", value, END, OUT ;
+
+(* 명령과 블록 *)
+statement = [ "-" ], ( [ request ], ( simple, END | initialize | group | branch | loop | match | using )
+                      | attempt ) ;
+request = "Please" | "Kindly" | "I want you to" | "I need you to" | ( "Can you" | "Could you" | "Would you" ), [ "please" ] | "I'd like you to" ;
+simple = binding | "Append", value, "to", target | "Remove", target
+       | "Add", value, "to", target | "Subtract", value, "from", target
+       | "Sort", target, [ "in ascending order" | "in descending order" ] | "Ask", value, "and call it", ID
+       | ( "Perform" | "Run" ), formula | "Return", [ values ] | print | raise | management
+       | "Stop the loop" | "Exit the loop" | "Skip to the next iteration" | "Continue to the next iteration"
+       | ( "End the program" | "Exit the program" ), [ "with exit code", value ] ;
+let = "Let", ID, [ ":", type ], "be" ;
+set = "Set", target, { "and", target }, "to" ;
+binding = ( let | set ), value | "Define", ID, "as a constant", value ;
+initialize = ( let | set ), article, qualified, [ "with the following fields" ], ":",
+             NL, IN, assignment, { assignment }, OUT ;
+assignment = "-", ID, ":", value, END ;
+values = value, { ",", value }, [ [ "," ], "and", value, { "and", value } ] ;
+print = ( "Print" | "Display" ), values, [ "separated by", value ], [ "without a newline" ],
+        [ "to", ( "stdout" | "stderr" ) ] ;
+suite = ":", NL, IN, statement, { statement }, OUT ;
+branch = "If", condition, ( ",", [ request ], simple, END
+       | suite, { [ "-" ], "Otherwise, if", condition, suite }, [ [ "-" ], "Otherwise", suite ] ) ;
+match = "Depending on", value, ":", NL, IN, arm, { arm }, [ [ "-" ], "Otherwise", arm_body ], OUT ;
+arm = [ "-" ], value, arm_body ;
+arm_body = suite | ":", simple, END ;
+loop = ( "Repeat", [ "the following" ], value, ( "time" | "times" ) | "While", condition | "Repeat until", condition
+       | ( "For each" | "For every" ), ID, ( "from", value, "to", value, [ "in steps of", value ]
+       | [ "and", ID ], "in", value ) ), suite ;
+using = "With", formula, "as", ID, suite ;
+
+(* 오류 *)
+error_decl = "Define", name, "as", ( "an error" | "a type of", qualified ), END
+           | "Error:", name, NL, IN, ( parent, [ message ] | message ), OUT ;
+parent = "Parent:", qualified, END ;
+message = "Message:", string, END ;
+attempt = "Try", [ "the following" ], suite, ( cleanup | ( success, handlers | handlers, [ success ] ), [ cleanup ] ) ;
+handlers = handler, { handler } ;
+handler = [ "-" ], ( "Catch", [ ID | kinds, [ "as", ID ] ]
+        | "If", ( "an error" | article, kinds ), "occurs", [ ", call it", ID ] ), suite ;
+kinds = kind, { "or", kind } ;
+kind = NAME, { ".", MEMBER } ;
+success = [ "-" ], ( "Else" | "On success" | "If successful" | "If no errors occur" ), suite ;
+cleanup = [ "-" ], ( "Finally" | "In any case" | "Regardless of the outcome" ), suite ;
+raise = "Raise", qualified, [ "with", value ] | "Fail with", qualified, [ "because", value ]
+      | "Reraise" | "Raise the error again" | "Raise the same error again" ;
+
+(* 동시 작업 표기. job과 Start의 formula는 최외곽이 호출이어야 한다.
+   waitForResults는 일반 내장 함수 호출로 읽는다. *)
+group = ( let | set ), "the results of", ( "running these tasks concurrently:" | "the following concurrent tasks:" ), NL, IN,
+        job, { job }, OUT ;
+job = "-", ( "Perform" | "Run" ), formula, END ;
+management = "Start", formula, [ "in the background" ], "as", ID | "Cancel", ID
+           | "Wait for", ( ID | ( "any of" | "all of" ), ID, { "and", ID }
+           | ID, [ [ ",", ID, { ",", ID }, [ "," ] ], ( "and" | "or" ), ID ], "to finish"
+           | value, ( "second" | "seconds" | "millisecond" | "milliseconds" ) ) ;

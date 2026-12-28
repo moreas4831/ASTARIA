@@ -1,0 +1,68 @@
+{
+  "id": "1894",
+  "title": "You can read all the source and still not be able to trust the program",
+  "author": "tofu",
+  "date": "12-10",
+  "time": "13:41",
+  "tags": [
+    "security",
+    "discussion"
+  ],
+  "views": 158,
+  "body": "I reread Ken Thompson's 1984 lecture, \"Reflections on Trusting Trust.\"\n\nYou plant two things in a compiler binary: code that inserts a backdoor when it compiles the login program, and code that puts both of these back in when it compiles the compiler itself. Then you remove every trace from the source. Now, even if you rebuild the compiler from clean source, the backdoor comes along.\n\nSo is open source not a reason to trust a program after all?",
+  "comments": [
+    {
+      "author": "jwpark",
+      "date": "12-10",
+      "time": "14:16",
+      "text": "There is a way to check: Wheeler's diverse double-compiling (DDC). You build the suspect compiler's source with a completely different compiler, then use the result to build the same source again. If that matches the original binary bit for bit, the binary really was made from that source."
+    },
+    {
+      "author": "tofu",
+      "date": "12-10",
+      "time": "14:29",
+      "reply": true,
+      "text": "And how do you trust the other compiler?"
+    },
+    {
+      "author": "jwpark",
+      "date": "12-10",
+      "time": "14:55",
+      "reply": true,
+      "text": "It doesn't have to be completely clean. It just can't have the same backdoor. Getting the same one into two compilers with different lineages is much harder. Your builds do need to be deterministic, though. If a timestamp or a path gets in, the output will differ even when nothing's wrong."
+    },
+    {
+      "author": "nightowl",
+      "date": "12-10",
+      "time": "15:20",
+      "text": "You can also build everything up from the bottom. Guix starts with a 357-byte binary and works its way up to GCC from source. That's small enough for a person to read byte by byte."
+    },
+    {
+      "author": "tofu",
+      "date": "12-10",
+      "time": "15:37",
+      "reply": true,
+      "text": "That still leaves the kernel and the CPU running it."
+    },
+    {
+      "author": "nightowl",
+      "date": "12-10",
+      "time": "16:02",
+      "reply": true,
+      "text": "Yes. And Guile, which drives the build, is still a 25 MB binary. What you have to trust doesn't go away. It gets smaller."
+    },
+    {
+      "author": "jwpark",
+      "date": "12-10",
+      "time": "16:48",
+      "text": "Also, DDC only shows that the binary matches the source. If there's a backdoor sitting right there in the source, someone still has to read it."
+    },
+    {
+      "author": "tofu",
+      "date": "12-10",
+      "time": "17:15",
+      "reply": true,
+      "text": "I wonder if anyone actually reads all of it these days"
+    }
+  ]
+}

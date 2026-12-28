@@ -1,0 +1,3 @@
+# How many ways can I answer 63 yes-or-no questions?
+
+Print $2 ^ 63$.

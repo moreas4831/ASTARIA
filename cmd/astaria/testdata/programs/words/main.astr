@@ -1,0 +1,16 @@
+# References
+- files
+- text
+- collections
+
+# Instructions
+Let `content` be $files.readText("input.txt")$.
+Let `words` be $text.split(content)$.
+Let `counts` be {}.
+
+For each `word` in `words`:
+    - Let `count` be $collections.get(counts, word, 0)$.
+    - Set $counts[word]$ to $count + 1$.
+
+For each `word` and `count` in `counts`:
+    - Print `word`, ": ", and `count`.

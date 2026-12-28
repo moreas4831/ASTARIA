@@ -1,0 +1,5 @@
+# Does the request ask for approval or a choice?
+
+Given `request`:
+- If `request` contains "approve" or `request` contains "choose", return true.
+- Return false.

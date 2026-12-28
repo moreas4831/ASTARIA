@@ -1,0 +1,5 @@
+Task: Area
+  Inputs: `width`, `height`
+  Return $width * height$.
+
+Print $Area(3, 4)$.

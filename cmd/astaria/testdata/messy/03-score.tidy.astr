@@ -1,0 +1,7 @@
+Let `score` be 92.
+If `score` is at least 90:
+  Print "Excellent".
+Otherwise, if `score` is at least 60:
+  Print "Pass".
+Otherwise:
+  Print "Retake".

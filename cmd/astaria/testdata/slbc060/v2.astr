@@ -1,0 +1,4 @@
+Let `items` be [[1, 2]].
+Set $items[0][1]$ to 42.
+Print `items`.
+Print $1 / 0$.

@@ -1,0 +1,48 @@
+{
+  "id": "1861",
+  "title": "same draft showing up twice, ok to delete one?",
+  "author": "paid2scroll",
+  "date": "12-08",
+  "time": "21:06",
+  "tags": [
+    "DevHub",
+    "bug"
+  ],
+  "views": 372,
+  "body": "Environment\nwin11 chrome\n\nSteps to reproduce\nwrote a bit, waited for autosave, clicked preview, then went back\n\nExpected behavior\none draft\n\nActual behavior\ntwo drafts\n\nsame title, same save time and everything. ok to delete one??\n\nnot sure if deleting one takes the other with it so i left them alone for now\n\nedit) tried it with a new post and yep, both of them get deleted lol",
+  "bold": [
+    "Environment",
+    "Steps to reproduce",
+    "Expected behavior",
+    "Actual behavior"
+  ],
+  "comments": [
+    {
+      "author": "moreas4831",
+      "date": "12-08",
+      "time": "21:24",
+      "text": "If you open each of them, is the number at the end of the URL the same?"
+    },
+    {
+      "author": "paid2scroll",
+      "date": "12-08",
+      "time": "21:31",
+      "reply": true,
+      "text": "yeah both 638"
+    },
+    {
+      "author": "moreas4831",
+      "date": "12-08",
+      "time": "21:50",
+      "reply": true,
+      "text": "Confirmed. It's one draft being listed twice. Please don't delete either of them until I've fixed it."
+    },
+    {
+      "author": "moreas4831",
+      "date": "12-16",
+      "time": "17:32",
+      "reply": true,
+      "text": "Fixed. You should only see one in your list now. Thanks for waiting."
+    }
+  ]
+}

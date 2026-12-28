@@ -1,0 +1,10 @@
+# Double the input
+
+Given `x`, return $x * 2$.
+
+## Examples
+
+| `x` | Output |
+|---|---|
+| 2 | 5 |
+| 3 | 7 |

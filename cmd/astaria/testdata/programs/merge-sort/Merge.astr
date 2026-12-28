@@ -1,0 +1,19 @@
+# Merge two sorted lists, keeping all duplicates
+
+Given `left` and `right`:
+
+Let `merged` be [].
+Let `leftSize` be the length of `left`.
+Let `rightSize` be the length of `right`.
+Let `i` be 0.
+Let `j` be 0.
+
+While $i < leftSize and j < rightSize$:
+    - If $left[i] <= right[j]$:
+        - Append $left[i]$ to `merged`.
+        - Set `i` to $i + 1$.
+    - Otherwise:
+        - Append $right[j]$ to `merged`.
+        - Set `j` to $j + 1$.
+
+Return $merged + left[i:] + right[j:]$.

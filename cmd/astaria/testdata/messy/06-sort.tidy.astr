@@ -1,0 +1,3 @@
+Let `scores` be [70, 95, 82].
+Sort `scores` in descending order.
+Print `scores`.

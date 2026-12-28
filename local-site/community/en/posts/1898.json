@@ -1,0 +1,21 @@
+{
+  "id": "1898",
+  "title": "5 Questions I Keep Getting About ASTARIA",
+  "author": "moreas4831",
+  "date": "12-10",
+  "time": "19:22",
+  "tags": [
+    "ASTARIA",
+    "tips"
+  ],
+  "views": 511,
+  "body": "Q1. Do I get better results if I ask nicely?\n\nYou get the same results. `Could you please print` and `Print` do exactly the same thing.\n\nStill, a lot of people seem to be in the habit, so I made sure it understands.\n\nQ2. I wrote “You are a senior developer with 20 years of experience.” Why can't it read that?\n\nBecause that isn't something for ASTARIA to do. You can give it 20 years of experience, but it won't get any better at this.\n\nQ3. I told it to do whatever it thinks is best. Why does it want me to fix the line myself?\n\nASTARIA doesn't guess what you mean. If it can't read a line, it asks you to write it again. If it still can't after three tries, it shows you the line and stops.\n\nQ4. Do you train on what I put in?\n\nNo. What you put in never leaves the computer you're using.\n\nUnless you wrote a line telling it to send it somewhere. Then it sends it.\n\nQ5. Was this post written by AI too?\n\nYes. AI even numbered the questions.",
+  "bold": [
+    "Do I get better results if I ask nicely?",
+    "I wrote “You are a senior developer with 20 years of experience.” Why can't it read that?",
+    "I told it to do whatever it thinks is best. Why does it want me to fix the line myself?",
+    "Do you train on what I put in?",
+    "Was this post written by AI too?"
+  ],
+  "comments": []
+}

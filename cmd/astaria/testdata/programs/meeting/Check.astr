@@ -1,0 +1,14 @@
+# Check the reply against the original request
+
+# Skills
+- [review](Decide.astr)
+
+# Instructions
+
+Given `request` and `reply`:
+
+1. Let `expected` be $review.Decide(request)$.
+2. If `expected` equals "email" and `reply` does not contain "email":
+    - Raise ValueError with "Suggest an email instead."
+3. If `expected` equals "meeting" and `reply` does not contain "Let's meet":
+    - Raise ValueError with "Ask for a meeting."

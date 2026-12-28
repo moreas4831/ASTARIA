@@ -1,0 +1,22 @@
+# Route each inquiry to one team
+
+Given `message`:
+
+1. If `message` contains "refund", return {"category": "billing"}.
+2. If `message` contains "delivery", return {"category": "shipping"}.
+3. Return {"category": "general"}.
+
+## Output Format
+
+| Field | Type |
+|---|---|
+| `category` | String |
+
+## Examples
+
+| `message` | Output |
+|---|---|
+| "I need a refund." | {"category": "billing"} |
+| "Where is my delivery?" | {"category": "shipping"} |
+| "How can I contact you?" | {"category": "general"} |
+| "I need a refund for my delivery." | {"category": "billing"} |

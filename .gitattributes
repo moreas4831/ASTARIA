@@ -1,0 +1,9 @@
+# Captured bytecode and its companion sources must survive text-mode checkouts.
+*.slbc binary
+cmd/astaria/testdata/slbc060/*.astr text eol=lf
+cmd/astaria/testdata/slbc060/*.stderr text eol=lf
+*.bin binary
+*.syso binary
+
+# cmd.exe can misread labels in batch files with LF line endings.
+*.cmd text eol=crlf

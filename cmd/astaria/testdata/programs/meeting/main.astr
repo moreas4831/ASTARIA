@@ -1,0 +1,19 @@
+# Should we put this on the calendar?
+
+# Context
+
+## `request`
+
+> Can we book 30 minutes to go over this week's status update?
+
+# Skills
+- [review](Decide.astr)
+- [writer](Draft.astr)
+- [reviewer](Check.astr)
+
+# Instructions
+
+1. Let `decision` be $review.Decide(request)$.
+2. Let `reply` be $writer.Draft(decision)$.
+3. Perform $reviewer.Check(request, reply)$.
+4. Please **print** `reply`.

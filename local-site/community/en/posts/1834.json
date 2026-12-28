@@ -1,0 +1,19 @@
+{
+  "id": "1834",
+  "title": "10 Mistakes Backend Developers Make",
+  "author": "CodingInsights",
+  "date": "12-07",
+  "time": "09:14",
+  "tags": [
+    "backend",
+    "beginner"
+  ],
+  "views": 167,
+  "body": "Have you ever deployed right before leaving on a Friday, then spent the whole weekend dealing with an outage? Our team has. 😅\n\nSince that day, our team checks just 10 things before every deployment. Even experienced developers miss these surprisingly often, so count how many apply to you!\n\n✅ Top 10 Mistakes Every Backend Developer Should Avoid\n\n1. Skipping performance tests\n2. Not giving enough thought to edge cases\n3. Logging far too much\n4. Not logging what you need to track down problems\n5. Neglecting security checks\n6. Letting documentation go out of date\n7. Skipping the pre-deployment checklist\n\nThose are the ten mistakes. Since adopting this checklist, our team has had far fewer failed deployments.\n\n📌 Bookmark this so you can check it before your next deployment!",
+  "bold": [
+    "just 10 things",
+    "✅ Top 10 Mistakes Every Backend Developer Should Avoid",
+    "Bookmark this so you can check it before your next deployment!"
+  ],
+  "comments": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1916",
+  "title": "8 Principles of Good API Design",
+  "author": "CodingInsights",
+  "date": "12-21",
+  "time": "10:03",
+  "tags": [
+    "backend",
+    "API"
+  ],
+  "views": 16,
+  "body": "What separates a good API from a bad one? 🤔\n\nBuilding an API that works and building a well-designed API are two completely different things.\n\nToday, I've put together 8 API design principles you absolutely need to know in practice.\n\n1. Intuitive naming\n   The name of an endpoint should tell you intuitively what it does.\n\n2. A consistent interface\n   Keep your interface consistent across the entire API.\n\n3. Appropriate HTTP methods\n   Choose the most appropriate HTTP method for the purpose of each request.\n\n4. Clear error messages\n   An error message should make it clear what error occurred.\n\n5. Efficient data transfer\n   Leave out unnecessary data and send only the data you need.\n\n6. Designing for scalability\n   Keep scalability in mind so that your API is easy to scale.\n\n7. Thorough security\n   Pay close attention to security so that security vulnerabilities don't occur.\n\n8. Sufficient documentation\n   Provide sufficient documentation so that people can use your API just by reading the documentation.\n\n***\n\n🎯 In the end, a good API is an API that's good to use.\n\nMake it a habit to always think from the perspective of the developers who use your API!",
+  "bold": [
+    "well-designed API",
+    "Intuitive naming",
+    "A consistent interface",
+    "Appropriate HTTP methods",
+    "Clear error messages",
+    "Efficient data transfer",
+    "Designing for scalability",
+    "Thorough security",
+    "Sufficient documentation",
+    "In the end, a good API is an API that's good to use."
+  ],
+  "comments": []
+}

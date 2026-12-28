@@ -1,0 +1,7 @@
+# References
+- files
+
+# Instructions
+Print "시작".
+Perform $files.writeText("marker.txt", "ready")$.
+Print 9007199254740993.

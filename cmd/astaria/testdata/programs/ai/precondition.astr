@@ -1,0 +1,10 @@
+# Don't send a blank reply
+
+Task: PrepareReply
+    Inputs: `message`
+    Constraints:
+        Before you start:
+            - `message` must not be blank.
+    Return `message`.
+
+Print $PrepareReply("")$.

@@ -1,0 +1,35 @@
+{
+  "id": "1905",
+  "title": "My view count hasn't moved in days. Is it just me?",
+  "author": "hello123",
+  "date": "12-14",
+  "time": "20:16",
+  "tags": [
+    "DevHub",
+    "question"
+  ],
+  "views": 112,
+  "body": "My last post has been stuck at 47 views for days. Refreshing doesn't do anything.\n\nI thought it might just be my post, so I wrote down the counts on some other posts and checked again the next day. Not one of them had gone up.\n\nIf you're reading this right now, you're probably not being counted either.",
+  "comments": [
+    {
+      "author": "nightowl",
+      "date": "12-14",
+      "time": "20:41",
+      "text": "Never mind that, where's the button to write a post? I've looked everywhere"
+    },
+    {
+      "author": "hello123",
+      "date": "12-14",
+      "time": "20:49",
+      "reply": true,
+      "text": "I couldn't find it either"
+    },
+    {
+      "author": "nightowl",
+      "date": "12-14",
+      "time": "20:52",
+      "reply": true,
+      "text": "Then how did you write this one?"
+    }
+  ]
+}

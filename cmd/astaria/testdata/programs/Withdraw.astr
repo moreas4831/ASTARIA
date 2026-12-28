@@ -1,0 +1,16 @@
+# How much will I have left after a withdrawal?
+
+Given `balance` and `amount`, please return $balance - amount$.
+
+## Constraints
+
+Before you start:
+- `amount` must be positive.
+- `balance` must be at least `amount`.
+
+## Examples
+
+| `balance` | `amount` | Output |
+|---:|---:|---:|
+| 100 | 30 | 70 |
+| 100 | 100 | 0 |

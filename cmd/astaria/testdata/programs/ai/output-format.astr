@@ -1,0 +1,8 @@
+# Return the number of confirmed guests
+
+Task: CountGuests
+    Return "Three".
+    Output Format:
+        Return an Integer.
+
+Print $CountGuests()$.

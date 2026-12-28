@@ -1,0 +1,17 @@
+# References
+- files
+- text
+
+# Instructions
+Task: CountWords
+    Inputs: `path`
+
+    Let `content` be $files.readText(path)$.
+    Let `words` be $text.split(content)$.
+    Return the length of `words`.
+
+Let `wordCounts` be [].
+Set `wordCounts` to the results of the following concurrent tasks:
+    - Run $CountWords("a.txt")$.
+    - Run $CountWords("b.txt")$.
+    - Run $CountWords("c.txt")$.

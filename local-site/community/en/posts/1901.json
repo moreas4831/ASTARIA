@@ -1,0 +1,20 @@
+{
+  "id": "1901",
+  "title": "[Notice] “AI slop” is now a report reason",
+  "author": "moreas4831",
+  "date": "12-14",
+  "time": "11:05",
+  "tags": [
+    "notice"
+  ],
+  "views": 294,
+  "body": "A lot of you have been choosing “Other” when reporting posts and writing that they read like AI, so I've added “AI slop” as its own reason.\n\nUsing AI to write a post isn't against the rules. I'll read each reported post and decide.",
+  "comments": [
+    {
+      "author": "ysh0417",
+      "date": "12-14",
+      "time": "12:18",
+      "text": "moreas4831, remember that thing you said runs a prompt exactly as written? Could it filter out posts like these?"
+    }
+  ]
+}

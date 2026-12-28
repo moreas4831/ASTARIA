@@ -1,0 +1,3 @@
+scores = [70, 95, 82]
+sort scores descending
+print scores

@@ -1,0 +1,20 @@
+{
+  "id": "1912",
+  "title": "[Notice] Fixed: drafts showing up twice",
+  "author": "moreas4831",
+  "date": "12-16",
+  "time": "17:30",
+  "tags": [
+    "notice"
+  ],
+  "views": 176,
+  "body": "I've fixed the problem where the same post was listed twice in your drafts if you previewed an autosaved post and then went back.\n\nIt looked like two drafts, but it was really one, so deleting either of them removed both. Now it's listed only once, and there's nothing you need to clean up.\n\nThanks to paid2scroll for reporting it.",
+  "comments": [
+    {
+      "author": "paid2scroll",
+      "date": "12-16",
+      "time": "18:07",
+      "text": "oh nice theres only one now. thanks"
+    }
+  ]
+}

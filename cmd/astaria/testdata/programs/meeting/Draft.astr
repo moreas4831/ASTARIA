@@ -1,0 +1,10 @@
+# Write a one-sentence reply
+
+Given `decision`:
+- If `decision` equals "meeting", return "Let's meet to make the decision."
+- Return "This meeting could have been an email."
+
+## Constraints
+
+Before you start:
+- `decision` must be one of ["meeting", "email"].

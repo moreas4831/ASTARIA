@@ -1,0 +1,62 @@
+{
+  "id": "1874",
+  "title": "Doesn't one pass through a neural codec kill any speech watermark?",
+  "author": "ysh0417",
+  "date": "12-09",
+  "time": "10:27",
+  "tags": [
+    "audio",
+    "discussion"
+  ],
+  "views": 96,
+  "body": "I've been looking into watermarks for detecting synthetic speech. Methods like AudioSeal, which add the watermark to the waveform after generation, hold up fairly well against MP3 and noise. But resynthesize the audio once with EnCodec or DAC, and the detection rate drops to nearly zero (O'Reilly et al., 2025).\n\nI don't think this is a tuning problem. I think it's structural. A watermark hides where people can't hear it, and what people can't hear is the first thing a codec throws away. As codecs get better, won't we run out of places to hide one?",
+  "comments": [
+    {
+      "author": "jwpark",
+      "date": "12-09",
+      "time": "11:14",
+      "text": "If you add it to the waveform, yes. That's why people are now putting it in the codec's latent space. If the watermark is carried by the representation the codec keeps, it survives resynthesis along with everything else. There's a result where a watermark embedded in EnCodec's latent space could still be detected after DAC, which it never saw in training."
+    },
+    {
+      "author": "ysh0417",
+      "date": "12-09",
+      "time": "11:40",
+      "reply": true,
+      "text": "What do you measure quality against in that case? It can look good compared with the codec's reconstruction, but compared with the original, you've already lost whatever the codec took away."
+    },
+    {
+      "author": "jwpark",
+      "date": "12-09",
+      "time": "12:22",
+      "reply": true,
+      "text": "True. Most of the loss comes from the codec, not the watermark. If your TTS generates codec tokens in the first place, you're paying that cost anyway, so it's fine. For an existing recording, it's a lot to give up."
+    },
+    {
+      "author": "nightowl",
+      "date": "12-09",
+      "time": "13:05",
+      "text": "Even with perfect robustness, you haven't solved deepfake detection. If you find the watermark, that's evidence the audio came from that model. If you don't, you know nothing. A scammer isn't going to pick a model that adds a watermark."
+    },
+    {
+      "author": "ysh0417",
+      "date": "12-09",
+      "time": "13:31",
+      "reply": true,
+      "text": "What about the other way around, marking real recordings? Then you'd be suspicious of anything without one."
+    },
+    {
+      "author": "nightowl",
+      "date": "12-09",
+      "time": "13:58",
+      "reply": true,
+      "text": "Then attackers go from removing watermarks to forging them. They just have to put the \"real\" mark on a fake. There's already a paper on overwriting existing watermarks with a success rate of nearly 100%."
+    },
+    {
+      "author": "ysh0417",
+      "date": "12-09",
+      "time": "14:20",
+      "reply": true,
+      "text": "So making them hard to remove and making them hard to copy are two separate problems."
+    }
+  ]
+}

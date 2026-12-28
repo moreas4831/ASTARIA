@@ -1,0 +1,6 @@
+Let `a` be 9.9.
+Let `b` be 9.11.
+If `a` is greater than `b`:
+	Print "9.9 is bigger than 9.11".
+Otherwise:
+	Print "9.11 is bigger than 9.9".

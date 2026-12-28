@@ -1,0 +1,22 @@
+# Guardrails
+- Do not write to files.
+- Do not access the network.
+
+# Context
+## `comment`
+> Nice shop!
+
+# Instructions
+Let `price` be 1200.
+
+Task: Review
+    Inputs: `text`
+    Guardrails:
+        - Do not change `price`.
+        - Do not read files.
+    Print "Comment: ", `text`.
+    Return the length of `text`.
+
+Let `size` be $Review(comment)$.
+If `size` is greater than 5:
+    Print "The price is ", `price`, ".".

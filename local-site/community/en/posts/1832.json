@@ -1,0 +1,27 @@
+{
+  "id": "1832",
+  "title": "Redis Made Our API Slower. Here's How We Fixed It",
+  "author": "CodingInsights",
+  "date": "12-07",
+  "time": "09:11",
+  "tags": [
+    "backend",
+    "Redis"
+  ],
+  "views": 134,
+  "body": "We added Redis to take some load off our database, and somehow our API got slower. If you're in the same boat, here's how our team fixed it.\n\n🔍 So what was the cause?\n\nThe culprit was our Redis settings. The defaults just weren't right for our service.\n\nFirst, identify exactly which part of your current service is causing the problem.\nNext, adjust the settings to fit the size and traffic of your service.\nRather than changing several values at once, change them one at a time and check the effect.\n\n🚀 The results\n\nWe only changed a few settings, and responses are now much faster than they were before we added Redis. The difference was biggest during peak hours.\n\nBefore you rip out Redis, check your settings first!",
+  "bold": [
+    "🔍 So what was the cause?",
+    "Redis settings",
+    "The results",
+    "check your settings first"
+  ],
+  "comments": [
+    {
+      "author": "hashbrown",
+      "date": "12-07",
+      "time": "09:52",
+      "text": "Which settings did you change? Something in redis.conf, or the connection pool on the app side?"
+    }
+  ]
+}

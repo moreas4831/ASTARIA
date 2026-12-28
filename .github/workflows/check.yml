@@ -1,0 +1,26 @@
+name: Check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-24.04, macos-15]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7
+        with:
+          go-version: 1.27.5
+          cache: false
+      - run: go vet ./...
+      - run: go test -count=1 ./...
+      - name: Check for data races
+        if: runner.os == 'Linux'
+        run: go test -race -count=1 ./cmd/astaria ./internal/vm

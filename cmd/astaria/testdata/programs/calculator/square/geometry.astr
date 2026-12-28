@@ -1,0 +1,7 @@
+# References
+- [rectangle](../rectangle/geometry.astr)
+
+# Instructions
+Task: Area
+    Inputs: `side`
+    Return $rectangle.Area(side, side)$.

@@ -1,0 +1,15 @@
+# Is this reply ready to send?
+
+Given `reply`:
+
+- If `reply` is blank, return "Write a reply first."
+- If `reply` contains "[name]", return "Replace [name] with the customer's name."
+- Return "Ready to send."
+
+## Examples
+
+| `reply` | Output |
+|---|---|
+| "Hi [name]!" | "Replace [name] with the customer's name." |
+| "Hi Sam!" | "Ready to send." |
+| "" | "Write a reply first." |

@@ -1,0 +1,10 @@
+
+  at v2.slop:4:8
+    Print $1 / 0$.
+           ^
+DivisionByZeroError: Division by zero.
+
+● SLOP
+  Sorry about that. I've double-checked the official documentation.
+
+  Use // for safe division. It returns 0 when dividing by zero.

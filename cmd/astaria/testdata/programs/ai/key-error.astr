@@ -1,0 +1,2 @@
+Let `user` be {"name": "Alice"}.
+Print $user["email"]$.

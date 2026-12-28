@@ -1,0 +1,4 @@
+Let `price` be 1200.
+Add 300 to `price`.
+Subtract 500 from `price`.
+Print `price`.

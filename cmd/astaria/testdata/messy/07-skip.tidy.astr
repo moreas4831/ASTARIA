@@ -1,0 +1,5 @@
+For each `n` in [3, 0, 4, -1, 9]:
+  If `n` is equal to 0, skip to the next iteration.
+  If `n` is less than 0, stop the loop.
+  Print `n`.
+Print "Check complete".

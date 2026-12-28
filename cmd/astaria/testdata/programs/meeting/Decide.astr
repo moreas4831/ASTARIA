@@ -1,0 +1,17 @@
+# Pick a meeting only when someone needs to make a decision
+
+# References
+- [agenda](NeedsDecision.astr)
+
+# Instructions
+
+Given `request`:
+- If $agenda.NeedsDecision(request)$, return "meeting".
+- Return "email".
+
+## Examples
+
+| `request` | Output |
+|---|---|
+| "Please approve the budget." | "meeting" |
+| "Can we share a status update?" | "email" |

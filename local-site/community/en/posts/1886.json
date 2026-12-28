@@ -1,0 +1,28 @@
+{
+  "id": "1886",
+  "title": "[Solved] Process still running after I closed SSH",
+  "author": "frog05",
+  "date": "12-09",
+  "time": "23:17",
+  "tags": [
+    "linux",
+    "question"
+  ],
+  "views": 430,
+  "body": "Before I left work yesterday, I started a log collection script on the test server, closed the terminal, and went home.\n\nCame in this morning and found the script had been hard at work all night. 6 GB of log files...\n\nI stopped it with kill for now. But the Python script I started from the same window did stop when I left, so why did this one keep going?\n\nI ran both with & at the end. No tmux or anything.\n\n***\n\nSolved it. The shell script was starting it with nohup. I wrote that script myself and didn't remember...",
+  "comments": [
+    {
+      "author": "hashbrown",
+      "date": "12-09",
+      "time": "23:34",
+      "text": "Could you post just the line in that script that actually starts the collector?"
+    },
+    {
+      "author": "frog05",
+      "date": "12-09",
+      "time": "23:46",
+      "reply": true,
+      "text": "oh... found it when I went to copy that line. thanks lol"
+    }
+  ]
+}

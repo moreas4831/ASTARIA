@@ -1,0 +1,3 @@
+# Simulate a duplicate report without writing to disk
+
+Raise FileExistsError with "report.txt already exists.".

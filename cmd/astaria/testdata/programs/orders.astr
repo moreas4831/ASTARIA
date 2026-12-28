@@ -1,0 +1,41 @@
+# Process a pending order and print the total
+
+Enum: OrderStatus
+    - Pending
+    - Completed
+
+Struct: Order
+    - `quantity`: Integer
+    - `unitPrice`: Integer
+    - `status`: OrderStatus, defaulting to $OrderStatus.Pending$
+    - `total`: Integer, defaulting to 0
+
+Task: ProcessOrder
+    Inputs: `order`
+
+    Constraints:
+        Before you start:
+            - $order.quantity$ must be at least 1.
+            - $order.unitPrice$ must be at least 0.
+            - $order.status$ must equal $OrderStatus.Pending$.
+        Before returning the result:
+            - $result.total$ must equal $original.order.quantity * original.order.unitPrice$.
+            - $result.status$ must equal $OrderStatus.Completed$.
+
+    Instructions:
+        Set $order.total$ to $order.quantity * order.unitPrice$.
+        Set $order.status$ to $OrderStatus.Completed$.
+        Return `order`.
+
+    Output Format:
+        Return an Order.
+
+Let `request` be an Order with the following fields:
+    - `quantity`: 3
+    - `unitPrice`: 1000
+
+Try:
+    - Let `receipt` be $ProcessOrder(request)$.
+    - Print "Total: ${receipt.total}".
+If a PreconditionError occurs:
+    - Print "Order rejected."

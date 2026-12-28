@@ -1,0 +1,5 @@
+# What's the average response time?
+
+Let `minutes` be 30.
+Let `replies` be 0.
+Print $minutes / replies$.

@@ -1,0 +1,2717 @@
+Let a be 9.9.
+Let b be 9.11.
+If `a` is than `b`:
+	print Otherwise:
+	print
+---
+I read your prompt and tidied up a few things.
+    1  Let a be 9.9.  ->  Let `a` be 9.9.
+    2  Let b be 9.11.  ->  Let `b` be 9.11.
+Line#3  If `a` is than `b`:
+I can't see what to compare in "`a` is than `b`".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the 2 lines under it.
+> a is greater than b
+Line#3 now says:
+    If `a` is greater than `b`:
+Line#4  print Otherwise:
+I can't read this line.
+What should it say?
+Type the whole line, like: Print "Hello"
+Type skip to leave this line out.
+> print "x"
+Line#4 now says:
+    	Print "x".
+Line#5  print
+What should I print if a is greater than b?
+Type a number like 3, text in quotes like "Hello", or a variable like b.
+Type skip to leave this line out.
+> "y"
+---
+Let `a` be 9.9.
+Let `b` be 9.11.
+If `a` is greater than `b`:
+	Print "x".
+	print "y"
+=====
+let score be 72
+if score 90
+	print high
+otherwise
+	print
+---
+I tidied Line#1.
+    let score be 72  ->  Let `score` be 72.
+Line#2  if score 90
+I can't read this line.
+What should it say?
+Type the whole line, like: If total is greater than 3:
+Type skip to leave out this line and the one under it.
+> if score is at least 90
+Line#2 now says:
+    If `score` is at least 90:
+I also tidied these lines.
+    3  print high  ->  Print `high`.
+    4  otherwise  ->  Otherwise:
+Line#5  print
+What should I print otherwise?
+Type a number like 3, text in quotes like "Hello", or a variable like score.
+Type skip to leave this line out.
+> no
+I need a value here, so I can't use a yes or a no.
+Type a number like 3, text in quotes like "Hello", or a variable like score.
+Type skip to leave this line out.
+> "high"
+Line#3  Print `high`.
+This uses `high`, but nothing says what it is.
+What did you mean?
+  1  the text "high"
+  2  give `high` a value
+  3  write this line again
+  4  remove this line
+Type a number from 1 to 4.
+> 2
+Line#3  Print `high`.
+What is `high`?
+Type a number like 3, text in quotes like "Hello", a list like [1, 2], or a variable like score.
+> "low"
+---
+Let `score` be 72.
+Let `high` be "low".
+If `score` is at least 90:
+	Print `high`.
+Otherwise:
+	print "high"
+=====
+let x be 5
+let y be 6
+if x y:
+  print "a" otherwise print "b"
+---
+I read your prompt and tidied up a few things.
+    1  let x be 5  ->  Let `x` be 5.
+    2  let y be 6  ->  Let `y` be 6.
+Line#3  if x y:
+I can't see what to compare in "x y".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> if y is bigger than x
+Line#3 now says:
+    If `y` is greater than `x`:
+Line#4  print "a" otherwise print "b"
+I can't read this line.
+What should it say?
+Type the whole line, like: Print "Hello"
+Type skip to leave this line out.
+> print "a"
+Line#4 now says:
+      Print "a".
+---
+Let `x` be 5.
+Let `y` be 6.
+If `y` is greater than `x`:
+  Print "a".
+=====
+let x be 5
+let y be 6
+if x is than y: print "a" else: print "b"
+---
+I read your prompt and tidied up a few things.
+    1  let x be 5  ->  Let `x` be 5.
+    2  let y be 6  ->  Let `y` be 6.
+Line#3  if x is than y: print "a" else: print "b"
+I can't read this line.
+What should it say?
+Type the whole line. Put text in quotes, like: print "Hello"
+Type skip to leave this line out.
+> if x is less than y: print "a"
+Line#3 to Line#4 now say:
+    If `x` is less than `y`:
+        Print "a".
+---
+Let `x` be 5.
+Let `y` be 6.
+If `x` is less than `y`:
+    Print "a".
+=====
+print hello world
+let x 5
+print x print x
+---
+Line#1  print hello world
+I can't tell what "hello world" means here.
+What did you mean?
+  1  the text "hello world"
+  2  write this line again
+  3  remove this line
+Type 1, 2 or 3.
+> 1
+Line#1 now says:
+    print "hello world"
+Line#2  let x 5
+I can't read this line.
+What should it say?
+Type the whole line, like: Let name be "Hello"
+Type skip to leave this line out.
+> let x be 5
+Line#2 now says:
+    Let `x` be 5.
+Line#3  print x print x
+I can't tell what "x print x" means here.
+What did you mean?
+  1  the text "x print x"
+  2  write this line again
+  3  remove this line
+Type 1, 2 or 3.
+> print x. print x
+Line#3 now says:
+    Print `x`. Print `x`.
+---
+print "hello world"
+Let `x` be 5.
+Print `x`. Print `x`.
+=====
+let x be 5
+if x is greater:
+  print x
+---
+I read your prompt and tidied up a few things.
+    1  let x be 5  ->  Let `x` be 5.
+    3  print x  ->  Print `x`.
+Line#2  if x is greater:
+I can't see what to compare in "x is greater".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> 3
+I can't see what to compare in "3".
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> x is greater than 3
+Line#2 now says:
+    if `x` is greater than 3:
+---
+Let `x` be 5.
+if `x` is greater than 3:
+  Print `x`.
+=====
+let x be 5
+if x is greater than 3 and x is than 9:
+  print x
+---
+I read your prompt and tidied up a few things.
+    1  let x be 5  ->  Let `x` be 5.
+    3  print x  ->  Print `x`.
+Line#2  if x is greater than 3 and x is than 9:
+I can't see what to compare in "x is greater than 3 and x is than 9".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> x is greater than 3 and x is less than 9
+Line#2 now says:
+    if `x` is greater than 3 and `x` is less than 9:
+---
+Let `x` be 5.
+if `x` is greater than 3 and `x` is less than 9:
+  Print `x`.
+=====
+Let xs be [3, 1, 2].
+For each x xs:
+    print x
+Sort xs in order.
+Append 4 xs.
+Wait for 1.
+---
+I tidied Line#1.
+    Let xs be [3, 1, 2].  ->  Let `xs` be [3, 1, 2].
+Line#2  For each x xs:
+I can't read this line.
+What should it say?
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> for each x in xs:
+Line#2 now says:
+    For each `x` in `xs`:
+I also tidied Line#3.
+    print x  ->  Print `x`.
+Line#4  Sort xs in order.
+I can't read this line.
+What should it say?
+Type the whole line, like: Sort names
+Type skip to leave this line out.
+> sort xs in ascending order
+Line#4 now says:
+    Sort `xs` in ascending order.
+Line#5  Append 4 xs.
+I can't read this line.
+What should it say?
+Type the whole line, like: Append "Hello" to names
+Type skip to leave this line out.
+> append 4 to xs
+Line#5 now says:
+    Append 4 to `xs`.
+Line#6  Wait for 1.
+I can't read this line.
+What should it say?
+Type the whole line, like: Wait for 3 seconds
+Type skip to leave this line out.
+> wait for 1 second
+Line#6 now says:
+    Wait for 1 second.
+I added the time module, because the prompt needs it.
+---
+# Skills
+- time
+
+# Instructions
+Let `xs` be [3, 1, 2].
+For each `x` in `xs`:
+    Print `x`.
+Sort `xs` in ascending order.
+Append 4 to `xs`.
+Wait for 1 second.
+=====
+Let n be 3.
+Repeat until n greater:
+    add 1 n
+Print n separated "-".
+---
+I tidied Line#1.
+    Let n be 3.  ->  Let `n` be 3.
+Line#2  Repeat until n greater:
+I can't see what to compare in "n greater".
+Repeat until what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> n is greater than 5
+Line#2 now says:
+    Repeat until `n` is greater than 5:
+Line#3  add 1 n
+I can't read this line.
+What should it say?
+Type the whole line, like: Add 3 to total
+Type remove it to leave this line out.
+> add 1 to n
+Line#3 now says:
+        Add 1 to `n`.
+Line#4  Print n separated "-".
+I can't read this line.
+What should it say?
+Type the whole line, like: Print "Hello"
+Type skip to leave this line out.
+> print n separated by "-"
+Line#4 now says:
+    Print `n` separated by "-".
+---
+Let `n` be 3.
+Repeat until `n` is greater than 5:
+    Add 1 to `n`.
+Print `n` separated by "-".
+=====
+Let day be 1.
+Depending day:
+    1: print "one"
+    Ohterwise:
+        print "many"
+Try:
+    print 1
+If a ValueError:
+    print 2
+---
+I tidied Line#1.
+    Let day be 1.  ->  Let `day` be 1.
+Line#2  Depending day:
+I can't read this line.
+What should it say?
+Type the whole line, like: Depending on total:
+Type skip to leave out this line and the 3 lines under it.
+> depending on day:
+Line#2 now says:
+    Depending on `day`:
+Line#4  Ohterwise:
+I can't tell what "Ohterwise" means here.
+What did you mean?
+  1  the text "Ohterwise"
+  2  write this line again
+Type 1 or 2.
+> otherwise:
+Line#4 now says:
+        otherwise:
+Line#8  If a ValueError:
+I can't see what to compare in "a ValueError".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> if a ValueError occurs:
+Line#8 now says:
+    if a ValueError occurs:
+---
+Let `day` be 1.
+Depending on `day`:
+    1: print "one"
+    otherwise:
+        print "many"
+Try:
+    print 1
+if a ValueError occurs:
+    print 2
+=====
+Define a struct named with the following fields:
+    - x Integer
+Let p be Point with the following fields:
+    - x 1
+Print $p.x$.
+---
+Line#1  Define a struct named with the following fields:
+I can't read this line.
+What should it say?
+Type the whole line, like: Struct: Point
+Type skip to leave out this line and the one under it.
+> struct: Point
+Line#1 now says:
+    Struct: Point
+Line#2  - x Integer
+I can't read this line.
+What should it say?
+Type a field like y, or a field with a type like y: Integer
+Type skip to leave this line out.
+> - x: Integer
+Line#2 now says:
+        - `x`: Integer
+Line#3  Let p be Point with the following fields:
+I can't read this line.
+What should it say?
+Type the whole line, like: Let point be a Point:
+Type skip to leave out this line and the one under it.
+> let p be a Point with the following fields:
+Line#3 now says:
+    Let `p` be a Point with the following fields:
+Line#4  - x 1
+I can't read this line.
+What should it say?
+Type the whole line, like: x: 3
+Type skip to leave this line out.
+> - x: 1
+Line#4 now says:
+        - `x`: 1
+---
+Struct: Point
+    - `x`: Integer
+Let `p` be a Point with the following fields:
+    - `x`: 1
+Print $p.x$.
+=====
+let xs be [3, 1, 2]
+for each x xs:
+    print x
+sort xs in order
+let n be 3
+repeat until n greater:
+    add 1 n
+try:
+    print n xs
+if a ValueError:
+    print "oops"
+---
+I read your prompt and tidied up a few things.
+    1  let xs be [3, 1, 2]  ->  Let `xs` be [3, 1, 2].
+    5  let n be 3  ->  Let `n` be 3.
+Line#2  for each x xs:
+I can't read this line.
+What should it say?
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> for each x in xs:
+Line#2 now says:
+    For each `x` in `xs`:
+I also tidied Line#3.
+    print x  ->  Print `x`.
+Line#4  sort xs in order
+I can't read this line.
+What should it say?
+Type the whole line, like: Sort names
+Type skip to leave this line out.
+> sort xs in ascending order
+Line#4 now says:
+    Sort `xs` in ascending order.
+Line#6  repeat until n greater:
+I can't see what to compare in "n greater".
+Repeat until what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> n is greater than 5
+Line#6 now says:
+    repeat until `n` is greater than 5:
+Line#7  add 1 n
+I can't read this line.
+What should it say?
+Type the whole line, like: Add 3 to total
+Type remove it to leave this line out.
+> add 1 to n
+Line#7 now says:
+        Add 1 to `n`.
+Line#9  print n xs
+I can't tell what "n xs" means here.
+What did you mean?
+  1  the text "n xs"
+  2  write this line again
+  3  remove this line
+Type 1, 2 or 3.
+> print n and xs
+Line#9 now says:
+        Print `n` and `xs`.
+Line#10  if a ValueError:
+I can't see what to compare in "a ValueError".
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> if a ValueError occurs:
+Line#10 now says:
+    if a ValueError occurs:
+---
+Let `xs` be [3, 1, 2].
+For each `x` in `xs`:
+    Print `x`.
+Sort `xs` in ascending order.
+Let `n` be 3.
+repeat until `n` is greater than 5:
+    Add 1 to `n`.
+try:
+    Print `n` and `xs`.
+if a ValueError occurs:
+    print "oops"
+=====
+let xs be [3, 1, 2]
+for each x xs:
+    print x
+sort xs in order
+let n be 3
+repeat until n greater:
+    add 1 n
+raise
+for each k in
+    print k
+try:
+    print n xs
+---
+I read your prompt and tidied up a few things.
+    1  let xs be [3, 1, 2]  ->  Let `xs` be [3, 1, 2].
+    5  let n be 3  ->  Let `n` be 3.
+    9  for each k in  ->  For each `k` in:
+    10  print k  ->  Print `k`.
+Line#2  for each x xs:
+I can't read this line.
+What should it say?
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> for each x in xs:
+Line#2 now says:
+    For each `x` in `xs`:
+I also tidied Line#3.
+    print x  ->  Print `x`.
+Line#4  sort xs in order
+I can't read this line.
+What should it say?
+Type the whole line, like: Sort names
+Type skip to leave this line out.
+> sort xs in ascending order
+Line#4 now says:
+    Sort `xs` in ascending order.
+Line#6  repeat until n greater:
+I can't see what to compare in "n greater".
+Repeat until what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> n is greater than 5
+Line#6 now says:
+    repeat until `n` is greater than 5:
+Line#7  add 1 n
+I can't read this line.
+What should it say?
+Type the whole line, like: Add 3 to total
+Type remove it to leave this line out.
+> add 1 to n
+Line#7 now says:
+        Add 1 to `n`.
+Line#8  raise
+I can't read this line.
+What should it say?
+Type the whole line, like: Raise ValueError
+Type skip to leave this line out.
+> anything
+I'm not sure what "anything" means here.
+Type the whole line, like: Raise ValueError
+Type skip to leave this line out.
+> ?
+You can also type /back for the previous question, or /change to rewrite a line.
+Type the whole line, like: Raise ValueError
+Type skip to leave this line out.
+> skip
+Line#8  For each `k` in:
+For each `k` in what?
+  1  `xs`, which starts as [3, 1, 2]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like xs.
+Type skip to leave out this line and the one under it.
+> 1
+Line#8 now says:
+    For each `k` in `xs`:
+Line#11  print n xs
+I can't tell what "n xs" means here.
+What did you mean?
+  1  the text "n xs"
+  2  write this line again
+  3  remove this line
+Type 1, 2 or 3.
+> print n and xs
+Line#11 now says:
+        Print `n` and `xs`.
+Line#10  try:
+This tries something, but nothing says what to do if it fails.
+What should I do then?
+Type a step, like: print "Hello"
+> print "Hello"
+I added Line#12 to Line#13:
+    If an error occurs:
+        Print "Hello".
+---
+Let `xs` be [3, 1, 2].
+For each `x` in `xs`:
+    Print `x`.
+Sort `xs` in ascending order.
+Let `n` be 3.
+repeat until `n` is greater than 5:
+    Add 1 to `n`.
+For each `k` in `xs`:
+    Print `k`.
+try:
+    Print `n` and `xs`.
+If an error occurs:
+    Print "Hello".
+=====
+let scores be [70, 95, 82]
+let names be ["Kim", "Lee"]
+sort scores in order
+for each s in
+    print s
+---
+I read your prompt and tidied up a few things.
+    1  let scores be [70, 95, 82]  ->  Let `scores` be [70, 95, 82].
+    2  let names be ["Kim", "Lee"]  ->  Let `names` be ["Kim", "Lee"].
+    4  for each s in  ->  For each `s` in:
+    5  print s  ->  Print `s`.
+Line#3  sort scores in order
+I can't read this line.
+What should it say?
+Type the whole line, like: Sort names
+Type skip to leave this line out.
+> 2
+I'm not sure what "2" means here.
+Type the whole line, like: Sort names
+Type skip to leave this line out.
+> sort scores in ascending order
+Line#3 now says:
+    Sort `scores` in ascending order.
+Line#4  For each `s` in:
+For each `s` in what?
+  1  `names`, which is ["Kim", "Lee"]
+  2  `scores`, which starts as [70, 95, 82]
+Type 1 or 2, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> 2
+Line#4 now says:
+    For each `s` in `scores`:
+---
+Let `scores` be [70, 95, 82].
+Let `names` be ["Kim", "Lee"].
+Sort `scores` in ascending order.
+For each `s` in `scores`:
+    Print `s`.
+=====
+let price be 10
+let names be ["Kim"]
+let price be 20
+append "Lee" to
+for each n in names:
+    let copy be [1]
+sort
+print copy
+---
+I read your prompt and tidied up a few things.
+    1  let price be 10  ->  Let `price` be 10.
+    2  let names be ["Kim"]  ->  Let `names` be ["Kim"].
+    3  let price be 20  ->  Let `price` be 20.
+    5  for each n in names:  ->  For each `n` in `names`:
+    6  let copy be [1]  ->  Let `copy` be [1].
+    8  print copy  ->  Print `copy`.
+Line#4  append "Lee" to
+Append "Lee" to what?
+  1  `names`, which is ["Kim"]
+Type 1, or another variable.
+Type skip to leave this line out.
+> 1
+Line#4 now says:
+    append "Lee" to `names`
+Line#7  sort
+Sort what?
+  1  `names`, which starts as ["Kim"]
+Type 1, or another variable.
+Type skip to leave this line out.
+> 1
+Line#7 now says:
+    sort `names`
+Line#8  Print `copy`.
+This uses `copy`, but nothing says what it is.
+What is `copy`?
+Type a number like 3, text in quotes like "Hello", a list like [1, 2], or a variable like price.
+> 2
+---
+Let `price` be 10.
+Let `names` be ["Kim"].
+Let `price` be 20.
+append "Lee" to `names`
+For each `n` in `names`:
+    Let `copy` be [1].
+sort `names`
+Let `copy` be 2.
+Print `copy`.
+=====
+task: Total
+    inputs: items, tax
+    let sum be 0
+    for each i in
+        add i to
+    return sum
+print total([1, 2], 3)
+---
+I read your prompt and tidied up a few things.
+    2  inputs: items, tax  ->  Inputs: `items`, `tax`
+    3  let sum be 0  ->  Let `sum` be 0.
+    5  add i to  ->  Add `i` to.
+    6  return sum  ->  Return `sum`.
+    7  print total([1, 2], 3)  ->  Print $total([1, 2], 3)$.
+Line#4  For each `i` in:
+For each `i` in what?
+  1  `items`, which is an input
+  2  `tax`, which is an input
+Type 1 or 2, or a list like [1, 2, 3], a range like 1 to 10, or a variable like items.
+Type skip to leave out this line and the one under it.
+> 1
+Line#4 now says:
+        For each `i` in `items`:
+Line#5  Add `i` to.
+Add `i` to what?
+  1  `sum`, which is 0
+  2  `items`, which is an input
+  3  `tax`, which is an input
+Type 1, 2 or 3, or another variable.
+Type skip to leave this line out.
+> 1
+Line#5 now says:
+            Add `i` to `sum`.
+Line#7  Print $total([1, 2], 3)$.
+This calls total, but I don't know a task called total.
+Which task did you mean?
+  1  Total
+  2  total, and Line#1 should say total too
+  3  type the name of another task
+  4  write this line again
+  5  remove this line
+Type a number from 1 to 5.
+> 1
+Line#7 now says:
+    Print $Total([1, 2], 3)$.
+---
+task: Total
+    Inputs: `items`, `tax`
+    Let `sum` be 0.
+    For each `i` in `items`:
+        Add `i` to `sum`.
+    Return `sum`.
+Print $Total([1, 2], 3)$.
+=====
+let names be ["Kim", "Lee"]
+set names to []
+for each name in
+    print name
+if
+    print "done"
+---
+I read your prompt and tidied up a few things.
+    1  let names be ["Kim", "Lee"]  ->  Let `names` be ["Kim", "Lee"].
+    2  set names to []  ->  Set `names` to [].
+    4  print name  ->  Print `name`.
+    5  if  ->  If:
+Line#3  For each `name` in:
+For each `name` in what?
+  1  `names`, which starts as ["Kim", "Lee"]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> first one
+I'm not sure what "first one" means here.
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> the first
+I'm not sure what "the first" means here.
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> 1
+Line#3 now says:
+    For each `name` in `names`:
+Line#5  If:
+If what?
+Type a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> names is empty
+Line#5 now says:
+    If `names` is empty:
+---
+Let `names` be ["Kim", "Lee"].
+Set `names` to [].
+For each `name` in `names`:
+    Print `name`.
+If `names` is empty:
+    print "done"
+=====
+let ages be {"Kim": 20}
+for each name, age in
+    print name age
+remove
+---
+I tidied Line#1.
+    let ages be {"Kim": 20}  ->  Let `ages` be {"Kim": 20}.
+Line#2  for each name, age in
+I can't read this line.
+What should it say?
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> 1
+I'm not sure what "1" means here.
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> ?
+You can also type /back for the previous question, or /change to rewrite a line.
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> ages
+I'm not sure what "ages" means here.
+Type the whole line, like: For each name in ["Kim", "Lee"]:
+Type skip to leave out this line and the one under it.
+> (left)
+Main.astr:2:10: expected an identifier, got "name"
+---
+Let `ages` be {"Kim": 20}.
+for each name, age in
+    print name age
+remove
+=====
+let count be 3
+repeat times:
+    print "hi"
+subtract 1 from
+wait for
+---
+I tidied Line#1.
+    let count be 3  ->  Let `count` be 3.
+Line#2  repeat times:
+How many times should I repeat it?
+Type a number like 3, or a variable like count.
+Type skip to leave out this line and the one under it.
+> 2
+Line#4  subtract 1 from
+Subtract 1 from what?
+  1  `count`, which is 3
+Type 1, or another variable.
+Type skip to leave this line out.
+> 1
+Line#4 now says:
+    subtract 1 from `count`
+Line#5  wait for
+I can't read this line.
+What should it say?
+Type the whole line, like: Wait for 3 seconds
+Type skip to leave this line out.
+> 2 seconds
+I'm not sure what "2 seconds" means here.
+Type the whole line, like: Wait for 3 seconds
+Type skip to leave this line out.
+> wait for 2 seconds
+Line#5 now says:
+    Wait for 2 seconds.
+I added the time module, because the prompt needs it.
+---
+# Skills
+- time
+
+# Instructions
+Let `count` be 3.
+repeat 2 times:
+    print "hi"
+subtract 1 from `count`
+Wait for 2 seconds.
+=====
+let secret be "a very long text that nobody wants to see in full here"
+let xs be [secret, "b"]
+for each x in
+    print x
+let y: Strng be secret
+---
+I read your prompt and tidied up a few things.
+    1  let secret be "a very long text that nobody wants to see in full here"  ->  Let `secret` be "a very long text that nobody wants to see in full here".
+    2  let xs be [secret, "b"]  ->  Let `xs` be [`secret`, "b"].
+    4  print x  ->  Print `x`.
+    5  let y: Strng be secret  ->  Let `y`: Strng be `secret`.
+Line#3  For each `x` in:
+For each `x` in what?
+  1  `xs`, which is [`secret`, "b"]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like xs.
+Type skip to leave out this line and the one under it.
+> 1.
+Line#3 now says:
+    For each `x` in `xs`:
+Line#5  Let `y`: Strng be `secret`.
+This mentions a type called Strng, but I don't know that one.
+Which type did you mean?
+  1  String
+  2  type the name of another type
+  3  write this line again
+  4  remove this line
+Type a number from 1 to 4.
+> #1
+Line#5 now says:
+    Let `y`: String be `secret`.
+---
+Let `secret` be "a very long text that nobody wants to see in full here".
+Let `xs` be [`secret`, "b"].
+For each `x` in `xs`:
+    Print `x`.
+Let `y`: String be `secret`.
+=====
+let shared be [1, 2]
+task: Show
+    for each k in
+        print k
+$Show()$
+---
+I read your prompt and tidied up a few things.
+    1  let shared be [1, 2]  ->  Let `shared` be [1, 2].
+    4  print k  ->  Print `k`.
+    5  $Show()$  ->  Run $Show()$.
+Line#3  For each `k` in:
+For each `k` in what?
+  1  `shared`, which is [1, 2]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like shared.
+Type skip to leave out this line and the one under it.
+> 1
+Line#3 now says:
+        For each `k` in `shared`:
+---
+Let `shared` be [1, 2].
+task: Show
+    For each `k` in `shared`:
+        Print `k`.
+Run $Show()$.
+=====
+ask "What is your full name, please, and where do you live?" and call it who
+let xs be [1]
+set to 3
+---
+I read your prompt and tidied up a few things.
+    1  ask "What is your full name, please, and where do you live?" and call it who  ->  Ask "What is your full name, please, and where do you live?" and call it `who`.
+    2  let xs be [1]  ->  Let `xs` be [1].
+Line#3  set to 3
+Set what to 3?
+  1  `xs`, which is [1]
+  2  `who`, which is the answer to a question
+Type 1 or 2, or another variable.
+Type skip to leave this line out.
+> 1
+Line#3 now says:
+    set `xs` to 3
+---
+Ask "What is your full name, please, and where do you live?" and call it `who`.
+Let `xs` be [1].
+set `xs` to 3
+=====
+for each i from 1000000000 + 2000000000 + 3000000000 to 5:
+    add 1 to
+---
+I tidied Line#1.
+    for each i from 1000000000 + 2000000000 + 3000000000 to 5:  ->  For each `i` from $1000000000 + 2000000000 + 3000000000$ to 5:
+Line#2  add 1 to
+Add 1 to what?
+  1  `i`
+Type 1, or another variable.
+Type skip to leave this line out.
+> 1
+Line#2 now says:
+        add 1 to `i`
+---
+For each `i` from $1000000000 + 2000000000 + 3000000000$ to 5:
+    add 1 to `i`
+=====
+let names be ["Kim"]
+for each n in
+    print n
+---
+I read your prompt and tidied up a few things.
+    1  let names be ["Kim"]  ->  Let `names` be ["Kim"].
+    3  print n  ->  Print `n`.
+Line#2  For each `n` in:
+For each `n` in what?
+  1  `names`, which is ["Kim"]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> nams
+Line#2 now says:
+    For each `n` in `nams`:
+This uses `nams`, but nothing says what it is.
+What did you mean?
+  1  `names`
+  2  `nams`, and Line#1 should say `nams` too
+  3  give `nams` a value
+  4  write this line again
+Type a number from 1 to 4.
+> 1
+Line#2 now says:
+    For each `n` in `names`:
+---
+Let `names` be ["Kim"].
+For each `n` in `names`:
+    Print `n`.
+=====
+let names be ["Kim"]
+for each n in
+    print n
+---
+I read your prompt and tidied up a few things.
+    1  let names be ["Kim"]  ->  Let `names` be ["Kim"].
+    3  print n  ->  Print `n`.
+Line#2  For each `n` in:
+For each `n` in what?
+  1  `names`, which is ["Kim"]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> the second one
+I'm not sure what "the second one" means here.
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like names.
+Type skip to leave out this line and the one under it.
+> (left)
+Main.astr:2:16: expected a value, got ":"
+---
+Let `names` be ["Kim"].
+For each `n` in:
+    Print `n`.
+=====
+let v be [1]
+task: A
+    let v be 1
+    let w be v
+    add 1 to
+$A()$
+let q be v
+for each k in
+    print k
+---
+I read your prompt and tidied up a few things.
+    1  let v be [1]  ->  Let `v` be [1].
+    3  let v be 1  ->  Let `v` be 1.
+    4  let w be v  ->  Let `w` be `v`.
+    6  $A()$  ->  Run $A()$.
+    7  let q be v  ->  Let `q` be `v`.
+    8  for each k in  ->  For each `k` in:
+    9  print k  ->  Print `k`.
+Line#5  add 1 to
+Add 1 to what?
+  1  `w`, which is 1
+  2  `v`, which is 1
+Type 1 or 2, or another variable.
+Type skip to leave this line out.
+> 1
+Line#5 now says:
+        add 1 to `w`
+Line#8  For each `k` in:
+For each `k` in what?
+  1  `q`, which is [1]
+  2  `v`, which is [1]
+Type 1 or 2, or a list like [1, 2, 3], a range like 1 to 10, or a variable like q.
+Type skip to leave out this line and the one under it.
+> 1
+Line#8 now says:
+    For each `k` in `q`:
+---
+Let `v` be [1].
+task: A
+    Let `v` be 1.
+    Let `w` be `v`.
+    add 1 to `w`
+Run $A()$.
+Let `q` be `v`.
+For each `k` in `q`:
+    Print `k`.
+=====
+let ages be {"Kim": 20}
+for each k and a in ages:
+    add 1 to
+---
+I read your prompt and tidied up a few things.
+    1  let ages be {"Kim": 20}  ->  Let `ages` be {"Kim": 20}.
+    2  for each k and a in ages:  ->  For each `k` and `a` in `ages`:
+Line#3  add 1 to
+Add 1 to what?
+Type a variable like k.
+Type skip to leave this line out.
+> 1
+I need a variable here, and I can't read "1" as one.
+Type a variable like k.
+Type skip to leave this line out.
+> (left)
+Main.astr:3:5: expected a storage location
+---
+Let `ages` be {"Kim": 20}.
+For each `k` and `a` in `ages`:
+    add 1 to
+=====
+let x be 1
+set x to [1, 2]
+for each k in
+    print k
+---
+I read your prompt and tidied up a few things.
+    1  let x be 1  ->  Let `x` be 1.
+    2  set x to [1, 2]  ->  Set `x` to [1, 2].
+    4  print k  ->  Print `k`.
+Line#3  For each `k` in:
+For each `k` in what?
+Type a list like [1, 2, 3], or a range like 1 to 10.
+Type skip to leave out this line and the one under it.
+> x
+---
+Let `x` be 1.
+Set `x` to [1, 2].
+For each `k` in `x`:
+    Print `k`.
+=====
+try:
+    print 1
+if a ValueError occurs, call it e:
+    print 2
+    raise
+---
+I read your prompt and tidied up a few things.
+    3  if a ValueError occurs, call it e:  ->  If a ValueError occurs, call it `e`:
+    5  raise  ->  Raise the error again.
+---
+try:
+    print 1
+If a ValueError occurs, call it `e`:
+    print 2
+    Raise the error again.
+=====
+let done be false
+while
+    set done to true
+---
+I read your prompt and tidied up a few things.
+    1  let done be false  ->  Let `done` be false.
+    3  set done to true  ->  Set `done` to true.
+Line#2  While:
+While what?
+  1  `done`, which starts as false
+Type 1, or a comparison, like: a is greater than 5
+Type skip to leave out this line and the one under it.
+> 1
+Line#2 now says:
+    While `done`:
+---
+Let `done` be false.
+While `done`:
+    Set `done` to true.
+=====
+let xs be [1, 2]
+if 3 is in
+    print "yes"
+---
+I tidied Line#1.
+    let xs be [1, 2]  ->  Let `xs` be [1, 2].
+Line#2  if 3 is in
+I can't read this line.
+What should it say?
+Type the whole line, like: If total is greater than 3:
+Type skip to leave out this line and the one under it.
+> if xs contains 3:
+Line#2 now says:
+    If `xs` contains 3:
+---
+Let `xs` be [1, 2].
+If `xs` contains 3:
+    print "yes"
+=====
+let shared be [1, 2]
+task: Show
+    for each k in
+        print k
+perform Show()
+---
+I read your prompt and tidied up a few things.
+    1  let shared be [1, 2]  ->  Let `shared` be [1, 2].
+    4  print k  ->  Print `k`.
+    5  perform Show()  ->  Perform $Show()$.
+Line#3  For each `k` in:
+For each `k` in what?
+  1  `shared`, which is [1, 2]
+Type 1, or a list like [1, 2, 3], a range like 1 to 10, or a variable like shared.
+Type skip to leave out this line and the one under it.
+> 1
+Line#3 now says:
+        For each `k` in `shared`:
+---
+Let `shared` be [1, 2].
+task: Show
+    For each `k` in `shared`:
+        Print `k`.
+Perform $Show()$.
+=====
+let shared be [1, 2]
+let count be 1
+task: Show
+    add 1 to
+perform Show()
+print count
+---
+I read your prompt and tidied up a few things.
+    1  let shared be [1, 2]  ->  Let `shared` be [1, 2].
+    2  let count be 1  ->  Let `count` be 1.
+    5  perform Show()  ->  Perform $Show()$.
+    6  print count  ->  Print `count`.
+Line#4  add 1 to
+Add 1 to what?
+  1  `count`, which is 1
+Type 1, or another variable.
+Type skip to leave this line out.
+> 1
+Line#4 now says:
+        add 1 to `count`
+---
+Let `shared` be [1, 2].
+Let `count` be 1.
+task: Show
+    add 1 to `count`
+Perform $Show()$.
+Print `count`.
+=====
+task: Total
+    inputs: items
+    return 1
+print total([1])
+---
+I read your prompt and tidied up a few things.
+    2  inputs: items  ->  Inputs: `items`
+    4  print total([1])  ->  Print $total([1])$.
+Line#4  Print $total([1])$.
+This calls total, but I don't know a task called total.
+Which task did you mean?
+  1  Total
+  2  total, and Line#1 should say total too
+  3  type the name of another task
+  4  write this line again
+  5  remove this line
+Type a number from 1 to 5.
+> 1
+Line#4 now says:
+    Print $Total([1])$.
+---
+task: Total
+    Inputs: `items`
+    return 1
+Print $Total([1])$.
+=====
+let v be 1
+task: A
+    let v be [1]
+    perform B()
+task: B
+    print 1
+let q be v
+add 1 to
+print q
+---
+I read your prompt and tidied up a few things.
+    1  let v be 1  ->  Let `v` be 1.
+    3  let v be [1]  ->  Let `v` be [1].
+    4  perform B()  ->  Perform $B()$.
+    7  let q be v  ->  Let `q` be `v`.
+    9  print q  ->  Print `q`.
+Line#8  add 1 to
+Add 1 to what?
+  1  `q`, which is 1
+  2  `v`, which is 1
+Type 1 or 2, or another variable.
+Type skip to leave this line out.
+> 1
+Line#8 now says:
+    add 1 to `q`
+---
+Let `v` be 1.
+task: A
+    Let `v` be [1].
+    Perform $B()$.
+task: B
+    print 1
+Let `q` be `v`.
+add 1 to `q`
+Print `q`.
+=====
+let i be 5
+for each n from i + 1000000000 + 2000000000 + 30000 to 5:
+    print n
+    set to 3
+---
+I read your prompt and tidied up a few things.
+    1  let i be 5  ->  Let `i` be 5.
+    2  for each n from i + 1000000000 + 2000000000 + 30000 to 5:  ->  For each `n` from $i + 1000000000 + 2000000000 + 30000$ to 5:
+    3  print n  ->  Print `n`.
+Line#4  set to 3
+Set what to 3?
+  1  `n`
+  2  `i`, which is 5
+Type 1 or 2, or another variable.
+Type skip to leave this line out.
+> 1
+Line#4 now says:
+        set `n` to 3
+---
+Let `i` be 5.
+For each `n` from $i + 1000000000 + 2000000000 + 30000$ to 5:
+    Print `n`.
+    set `n` to 3
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> references
+What do you want to use?
+Type the name of a module, like text, or of a file, like Tools.astr.
+Type done when that's all.
+> text
+I wrote:
+    - text
+What else do you want to use?
+Type the name of a module, like math, or of a file, like Tools.astr.
+Type done when that's all.
+> context
+What should I call the first text?
+Type one word, like review.
+Type done when that's all.
+> post
+What does `post` say?
+Type the text as it is, one line at a time.
+> Hello 🔍 and 🚀
+I wrote:
+    > Hello 🔍 and 🚀
+What else does `post` say?
+Type the text as it is, one line at a time.
+Type done when that's all.
+> done
+Line#4  # Context
+What should I call the next text?
+Type one word, like review.
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> task CountEmojis
+I wrote:
+    Task: CountEmojis
+What should the task do?
+Type a step, like: print "Hello"
+> takes post
+I wrote:
+        Inputs: `post`
+What should the task do?
+Type a step, like: print "Hello"
+> constraints
+I wrote:
+        Constraints:
+Should I check before I start, or before I return the result?
+Type start or result.
+Type done when that's all.
+> start
+I wrote:
+            Before you start:
+What must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> post is not blank
+I wrote:
+                - `post` is not blank.
+What else must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> done
+What should the task do?
+Type a step, like: print "Hello"
+> let emojis be ["🔍", "🚀"]
+I wrote:
+        Let `emojis` be ["🔍", "🚀"].
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> let found be 0
+I wrote:
+        Let `found` be 0.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> for each emoji in emojis
+I wrote:
+        For each `emoji` in `emojis`:
+What should I do each time?
+Type a step, like: print "Hello"
+> if post contains emoji, add 1 to found
+I wrote:
+            If `post` contains `emoji`:
+                Add 1 to `found`.
+Line#17  For each `emoji` in `emojis`:
+What else should I do each time?
+Type a step like print "Hello", or done when that's all.
+> done
+Line#10  Task: CountEmojis
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> return found
+I wrote:
+        Return `found`.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> examples
+I wrote:
+        Examples:
+What is `post` in an example?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> Hello 🔍
+And what should come out?
+Type a number like 3, or text in quotes like "Hello".
+> 1
+I wrote:
+            - Input: "Hello 🔍"
+              Output: 1
+Line#21  Examples:
+What is `post` in another example?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> 🚀🚀
+And what should come out?
+Type a number like 3, or text in quotes like "Hello".
+> 1
+I wrote:
+            - Input: "🚀🚀"
+              Output: 1
+Line#21  Examples:
+What is `post` in another example?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print CountEmojis(post)
+I wrote:
+    Print $CountEmojis(post)$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+# References
+- text
+
+# Context
+
+## `post`
+> Hello 🔍 and 🚀
+
+# Instructions
+Task: CountEmojis
+    Inputs: `post`
+    Constraints:
+        Before you start:
+            - `post` is not blank.
+    Let `emojis` be ["🔍", "🚀"].
+    Let `found` be 0.
+    For each `emoji` in `emojis`:
+        If `post` contains `emoji`:
+            Add 1 to `found`.
+    Return `found`.
+    Examples:
+        - Input: "Hello 🔍"
+          Output: 1
+        - Input: "🚀🚀"
+          Output: 1
+
+Print $CountEmojis(post)$.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> struct Point
+I wrote:
+    Struct: Point
+Which fields does Point have?
+Type a field like x, or a field with a type like x: Integer
+> x, y
+I wrote:
+        - `x`
+        - `y`
+Which other fields does Point have?
+Type a field like z, or a field with a type like z: Integer
+Type done when that's all.
+> always
+I wrote:
+        Constraints:
+            At all times:
+What must always be true?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> x is at least 0
+I wrote:
+                - `x` is at least 0.
+What else must always be true?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> done
+Line#1  Struct: Point
+Which other fields does Point have?
+Type a field like z, or a field with a type like z: Integer
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> task Move with p and dx
+I wrote:
+    Task: Move
+        Inputs: `p`, `dx`
+What should the task do?
+Type a step, like: print "Hello"
+> guardrails
+I wrote:
+        Guardrails:
+What should the task never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> do not print
+I wrote:
+            - Do not print anything.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> done
+What should the task do?
+Type a step, like: print "Hello"
+> return p.x + dx
+I wrote:
+        Return $p.x + dx$.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let a
+What is `a`?
+Type a number like 3, or text in quotes like "Hello".
+> Point
+I wrote:
+    Let `a` be a Point:
+What is `x`?
+Type a number like 3, or text in quotes like "Hello".
+> 3
+I wrote:
+        - `x`: 3
+What is `y`?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> 4
+I wrote:
+        - `y`: 4
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Struct: Point
+    - `x`
+    - `y`
+    Constraints:
+        At all times:
+            - `x` is at least 0.
+
+Task: Move
+    Inputs: `p`, `dx`
+    Guardrails:
+        - Do not print anything.
+    Return $p.x + dx$.
+
+Let `a` be a Point:
+    - `x`: 3
+    - `y`: 4
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> enum Color
+I wrote:
+    Enum: Color
+Which values can Color have?
+Type one word, like Red.
+> Red, Green and Blue
+I wrote:
+        - Red
+        - Green
+        - Blue
+Which other values can Color have?
+Type one word, like Yellow.
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> error TooBig
+I wrote:
+    Error: TooBig
+What should the message say?
+Type the text as it is.
+> the number is too big
+I wrote:
+        Message: "the number is too big"
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let c be Color.Red
+I wrote:
+    Let `c` be $Color.Red$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> depending on c
+I wrote:
+    Depending on `c`:
+Which value is the first case for?
+Type a number like 3, or text in quotes like "Hello".
+> Color.Red
+I wrote:
+        $Color.Red$:
+What should I do then?
+Type a step, like: print "Hello"
+> print "red"
+I wrote:
+            Print "red".
+What else should I do then?
+Type a step like print "Hello", or done when that's all.
+> done
+Line#10  Depending on `c`:
+Which value is the next case for? Type otherwise for all the rest.
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> otherwise
+I wrote:
+        Otherwise:
+What should I do otherwise?
+Type a step, like: print "Hello"
+> print "other"
+I wrote:
+            Print "other".
+What else should I do otherwise?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> try
+I wrote:
+    Try:
+What should I try?
+Type a step, like: print "Hello"
+> raise TooBig
+I wrote:
+        Raise TooBig.
+What else should I try?
+Type a step like print "Hello", or done when that's all.
+> catch TooBig
+I wrote:
+    Catch TooBig:
+What should I do then?
+Type a step, like: print "Hello"
+> print "caught"
+I wrote:
+        Print "caught".
+What else should I do then?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> finally
+I wrote:
+    Finally:
+What should I do then?
+Type a step, like: print "Hello"
+> print "bye"
+I wrote:
+        Print "bye".
+What else should I do then?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Enum: Color
+    - Red
+    - Green
+    - Blue
+
+Error: TooBig
+    Message: "the number is too big"
+
+Let `c` be $Color.Red$.
+Depending on `c`:
+    $Color.Red$:
+        Print "red".
+    Otherwise:
+        Print "other".
+Try:
+    Raise TooBig.
+Catch TooBig:
+    Print "caught".
+Finally:
+    Print "bye".
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> task Double(n)
+I wrote:
+    Task: Double
+        Inputs: `n`
+What should the task do?
+Type a step, like: print "Hello"
+> return n * 2
+I wrote:
+        Return $n * 2$.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> run these concurrently
+I wrote:
+    Let `results` be the results of running these tasks concurrently:
+Which task should I run first?
+Type a task with its inputs, like Double(2).
+> results
+I need a task to run here, and I can't read "results" as one.
+Type a task with its inputs, like Double(2).
+> Double(2)
+I wrote:
+        - Run $Double(2)$.
+Which task should I run at the same time?
+Type a task with its inputs, like Double(2).
+Type done when that's all.
+> Double(3)
+I wrote:
+        - Run $Double(3)$.
+Which task should I run at the same time?
+Type a task with its inputs, like Double(2).
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print results
+I wrote:
+    Print `results`.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Task: Double
+    Inputs: `n`
+    Return $n * 2$.
+
+Let `results` be the results of running these tasks concurrently:
+    - Run $Double(2)$.
+    - Run $Double(3)$.
+Print `results`.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> def add(a, b)
+I wrote:
+    Task: add
+        Inputs: `a`, `b`
+What should the task do?
+Type a step, like: print "Hello"
+> return a + b
+I wrote:
+        Return $a + b$.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print add(1, 2)
+I wrote:
+    Print $add(1, 2)$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> while true
+I wrote:
+    While true:
+What should I do each time?
+Type a step, like: print "Hello"
+> stop
+I wrote:
+        Stop the loop.
+What else should I do each time?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> repeat 3 times
+I wrote:
+    Repeat 3 times:
+What should I repeat?
+Type a step, like: print "Hello"
+> print "hi"
+I wrote:
+        Print "hi".
+What else should I repeat?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Task: add
+    Inputs: `a`, `b`
+    Return $a + b$.
+
+Print $add(1, 2)$.
+While true:
+    Stop the loop.
+Repeat 3 times:
+    Print "hi".
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> given a and b
+I wrote:
+    Given `a` and `b`:
+What should I do with it?
+Type a step, like: print "Hello"
+> return a + b
+I wrote:
+    Return $a + b$.
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> output format
+What is in the result?
+Type a field like count: Integer, or only a type like List.
+Type done when that's all.
+> Integer
+I wrote:
+    Return an Integer.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> example
+What is `a` in an example?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> 1
+And what is `b`?
+Type a number like 3, or text in quotes like "Hello".
+> 2
+And what should come out?
+Type a number like 3, or text in quotes like "Hello".
+> 3
+I wrote:
+    | `a` | `b` | Output |
+    |---|---|---|
+    | 1 | 2 | 3 |
+What is `a` in another example?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Given `a` and `b`:
+Return $a + b$.
+
+## Output Format
+Return an Integer.
+
+## Examples
+
+| `a` | `b` | Output |
+|---|---|---|
+| 1 | 2 | 3 |
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> task Greet
+I wrote:
+    Task: Greet
+What should the task do?
+Type a step, like: print "Hello"
+> print "Hello ", name
+I wrote:
+        Print "Hello ", `name`.
+This uses `name`, but nothing says what it is.
+What did you mean?
+  1  the text "name"
+  2  give `name` a value, or let the task take it
+  3  write it again
+Type 1, 2 or 3.
+> 2
+What is `name`?
+Type a number like 3, text in quotes like "name", or a list like [1, 2].
+Type input if the task takes it.
+> input
+I wrote:
+        Inputs: `name`
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> greet("Kim")
+I wrote:
+    Run $Greet("Kim")$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Task: Greet
+    Inputs: `name`
+    Print "Hello ", `name`.
+
+Run $Greet("Kim")$.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> given a
+I wrote:
+    Given `a`:
+What should I do with it?
+Type a step, like: print "Hello"
+> let total be a + b
+I wrote:
+    Let `total` be $a + b$.
+What is `b`?
+Type a number like 3, text in quotes like "b", a list like [1, 2], or a variable like a.
+Type input if the task takes it.
+> input
+I wrote:
+    Given `a` and `b`:
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> return total
+I wrote:
+    Return `total`.
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> constraints
+Should I check before I start, or before I return the result?
+Type start or result.
+Type done when that's all.
+> start
+I wrote:
+    Before you start:
+What must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> a is positive
+I wrote:
+    - `a` is positive.
+What else must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> done
+Line#1  Given `a` and `b`:
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> result
+I'm not sure what "result" means here.
+A step can look like one of these:
+  print "Hello"
+  let total be 5
+  let names be ["Kim", "Lee"]
+  ask "How old are you?" and call it age
+  if total is greater than 3, print "Big"
+  repeat 3 times: print "Hi"
+  task: Double
+Type a step like print "Hello", or done when that's all.
+> result is greater than a
+I'm not sure what "result is greater than a" means here.
+Type a step like print "Hello", or done when that's all.
+> 3
+I can't work out this step, and asking again won't help.
+Could you write it in Main.astr and run it again? I kept everything else you told me.
+the code could not be worked out
+---
+Given `a` and `b`:
+Let `total` be $a + b$.
+Return `total`.
+
+## Constraints
+Before you start:
+- `a` is positive.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> struct Point
+I wrote:
+    Struct: Point
+Which fields does Point have?
+Type a field like x, or a field with a type like x: Integer
+> x, y
+I wrote:
+        - `x`
+        - `y`
+Which other fields does Point have?
+Type a field like z, or a field with a type like z: Integer
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> task Move with p and dx
+I wrote:
+    Task: Move
+        Inputs: `p`, `dx`
+What should the task do?
+Type a step, like: print "Hello"
+> guardrails
+I wrote:
+        Guardrails:
+What should the task never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> do not print
+I wrote:
+            - Do not print anything.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> done
+What should the task do?
+Type a step, like: print "Hello"
+> return p.x + dx
+I wrote:
+        Return $p.x + dx$.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let a
+What is `a`?
+Type a number like 3, or text in quotes like "Hello".
+> a Point
+I wrote:
+    Let `a` be a Point:
+What is `x`?
+Type a number like 3, or text in quotes like "Hello".
+> 3
+I wrote:
+        - `x`: 3
+What is `y`?
+Type a number like 3, or text in quotes like "Hello".
+Type done when that's all.
+> 4
+I wrote:
+        - `y`: 4
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print move(a, 2)
+I wrote:
+    Print $Move(a, 2)$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print a.x
+I wrote:
+    Print $a.x$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> (left)
+the program is not finished
+---
+Struct: Point
+    - `x`
+    - `y`
+
+Task: Move
+    Inputs: `p`, `dx`
+    Guardrails:
+        - Do not print anything.
+    Return $p.x + dx$.
+
+Let `a` be a Point:
+    - `x`: 3
+    - `y`: 4
+Print $Move(a, 2)$.
+Print $a.x$.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> task Double(n)
+I wrote:
+    Task: Double
+        Inputs: `n`
+What should the task do?
+Type a step, like: print "Hello"
+> return n * 2
+I wrote:
+        Return $n * 2$.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> run these concurrently
+I wrote:
+    Let `results` be the results of running these tasks concurrently:
+Which task should I run first?
+Type a task with its inputs, like Double(2).
+> Double(2)
+I wrote:
+        - Run $Double(2)$.
+Which task should I run at the same time?
+Type a task with its inputs, like Double(2).
+Type done when that's all.
+> double(3)
+I wrote:
+        - Run $Double(3)$.
+Which task should I run at the same time?
+Type a task with its inputs, like Double(2).
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print results
+I wrote:
+    Print `results`.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Task: Double
+    Inputs: `n`
+    Return $n * 2$.
+
+Let `results` be the results of running these tasks concurrently:
+    - Run $Double(2)$.
+    - Run $Double(3)$.
+Print `results`.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> given a
+I wrote:
+    Given `a`:
+What should I do with it?
+Type a step, like: print "Hello"
+> let total be a + b
+I wrote:
+    Let `total` be $a + b$.
+What is `b`?
+Type a number like 3, text in quotes like "b", a list like [1, 2], or a variable like a.
+Type input if the task takes it.
+> input
+I wrote:
+    Given `a` and `b`:
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> return total
+I wrote:
+    Return `total`.
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> constraints
+Should I check before I start, or before I return the result?
+Type start or result.
+Type done when that's all.
+> start
+I wrote:
+    Before you start:
+What must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> a is positive
+I wrote:
+    - `a` is positive.
+What else must be true before I start?
+Type a comparison, like: a is greater than 5
+Type done when that's all.
+> done
+Line#1  Given `a` and `b`:
+What else should I do with it?
+Type a step like print "Hello", or done when that's all.
+> result
+I'm not sure what "result" means here.
+A step can look like one of these:
+  print "Hello"
+  let total be 5
+  let names be ["Kim", "Lee"]
+  ask "How old are you?" and call it age
+  if total is greater than 3, print "Big"
+  repeat 3 times: print "Hi"
+  task: Double
+Type a step like print "Hello", or done when that's all.
+> result is greater than a
+I'm not sure what "result is greater than a" means here.
+Type a step like print "Hello", or done when that's all.
+> 3
+I can't work out this step, and asking again won't help.
+Could you write it in Main.astr and run it again? I kept everything else you told me.
+the code could not be worked out
+---
+Given `a` and `b`:
+Let `total` be $a + b$.
+Return `total`.
+
+## Constraints
+Before you start:
+- `a` is positive.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> let a be 1
+I wrote:
+    Let `a` be 1.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let b be 2
+I wrote:
+    Let `b` be 2.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let total be a + b
+I wrote:
+    Let `total` be $a + b$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let c be a
+I wrote:
+    Let `c` be `a`.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let d be a + z
+I wrote:
+    Let `d` be $a + z$.
+What is `z`?
+Type a number like 3, text in quotes like "z", a list like [1, 2], or a variable like c.
+> 3
+I wrote:
+    Let `z` be 3.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print total, " ", d
+I wrote:
+    Print `total`, " ", `d`.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Let `a` be 1.
+Let `b` be 2.
+Let `total` be $a + b$.
+Let `c` be `a`.
+Let `z` be 3.
+Let `d` be $a + z$.
+Print `total`, " ", `d`.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> let pet be a dog
+I don't know a struct called "dog".
+A step that starts like that looks like: Let name be "Hello"
+Type a step like print "Hello", or done when that's all.
+> struct Pet
+I wrote:
+    Struct: Pet
+Which fields does Pet have?
+Type a field like x, or a field with a type like x: Integer
+> name
+I wrote:
+        - `name`
+Which other fields does Pet have?
+Type a field like x, or a field with a type like x: Integer
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> let pet be a Pet
+I wrote:
+    Let `pet` be a Pet:
+What is `name`?
+Type a number like 3, or text in quotes like "Hello".
+> Rex
+I wrote:
+        - `name`: `Rex`
+This uses `Rex`, but nothing says what it is.
+What did you mean?
+  1  the text "Rex"
+  2  give `Rex` a value
+  3  write it again
+Type 1, 2 or 3.
+> 1
+I wrote:
+        - `name`: "Rex"
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print pet.name
+I wrote:
+    Print $pet.name$.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> if pet.name is "Rex", print "yes"
+I wrote:
+    If $pet.name$ is equal to "Rex":
+        Print "yes".
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Struct: Pet
+    - `name`
+
+Let `pet` be a Pet:
+    - `name`: "Rex"
+Print $pet.name$.
+If $pet.name$ is equal to "Rex":
+    Print "yes".
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - never change price
+        - don't change n
+        - do not print
+    Return `n`.
+Print $Look(1)$.
+---
+I read your prompt and tidied up a few things.
+    5  - never change price  ->  - Do not change `price`.
+    6  - don't change n  ->  - Do not change `n`.
+    7  - do not print  ->  - Do not print anything.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `price`.
+        - Do not change `n`.
+        - Do not print anything.
+    Return `n`.
+Print $Look(1)$.
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change .
+    Return `n`.
+Print $Look(1)$.
+---
+Line#5  - Do not change .
+What should the task never change?
+  1  `n`, which is an input
+  2  `price`, which is 5
+Type 1 or 2, or another variable.
+Type skip to leave this line out.
+> price
+Line#5 now says:
+            - Do not change `price`.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `price`.
+    Return `n`.
+Print $Look(1)$.
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `cost`.
+    Return `n`.
+Print $Look(1)$.
+---
+Line#5  - Do not change `cost`.
+This keeps `cost` from changing, but there is no `cost` that the task can use.
+Which variable did you mean?
+  1  `n`
+  2  `price`
+  3  type the name of another variable
+  4  write this line again
+  5  remove this line
+Type a number from 1 to 5.
+> 1
+Line#5 now says:
+            - Do not change `n`.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `n`.
+    Return `n`.
+Print $Look(1)$.
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - do not change prise
+    Return `n`.
+Print $Look(1)$.
+---
+I tidied Line#5.
+    - do not change prise  ->  - Do not change `prise`.
+Line#5  - Do not change `prise`.
+This keeps `prise` from changing, but there is no `prise` that the task can use.
+Which variable did you mean?
+  1  `n`
+  2  `price`
+  3  type the name of another variable
+  4  write this line again
+  5  remove this line
+Type a number from 1 to 5.
+> 3
+Line#5  - Do not change `prise`.
+Which variable should it be?
+Type a variable like n.
+Type skip to leave this line out.
+> n
+Line#5 now says:
+            - Do not change `n`.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `n`.
+    Return `n`.
+Print $Look(1)$.
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not chnage `price`.
+    Return `n`.
+Print $Look(1)$.
+---
+Line#5  - Do not chnage `price`.
+I can't read this line.
+What should it say?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type skip to leave this line out.
+> 1
+I can't promise not to "1".
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type skip to leave this line out.
+> change price
+Line#5 now says:
+            - Do not change `price`.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `price`.
+    Return `n`.
+Print $Look(1)$.
+=====
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not raed files.
+    Return `n`.
+Print $Look(1)$.
+---
+Line#5  - Do not raed files.
+I can't read this line.
+What should it say?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type skip to leave this line out.
+> read files
+Line#5 now says:
+            - Do not read files.
+---
+Let `price` be 5.
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not read files.
+    Return `n`.
+Print $Look(1)$.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> let price be 5
+I wrote:
+    Let `price` be 5.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> task Look with n
+I wrote:
+    Task: Look
+        Inputs: `n`
+What should the task do?
+Type a step, like: print "Hello"
+> guardrails
+I wrote:
+        Guardrails:
+What should the task never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> change price
+I wrote:
+            - Do not change `price`.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> never change n
+I wrote:
+            - Do not change `n`.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files. To keep a variable the same, type change and its name, like change price.
+Type done when that's all.
+> done
+What should the task do?
+Type a step, like: print "Hello"
+> return n
+I wrote:
+        Return `n`.
+What else should the task do?
+Type a step like print "Hello", or done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+Let `price` be 5.
+
+Task: Look
+    Inputs: `n`
+    Guardrails:
+        - Do not change `price`.
+        - Do not change `n`.
+    Return `n`.
+=====
+guardrails
+never access the network
+- dont write to files
+
+instructions
+print 1
+---
+I read your prompt and tidied up a few things.
+    1  guardrails  ->  # Guardrails
+    2  never access the network  ->  - Do not access the network.
+    3  - dont write to files  ->  - Do not write to files.
+    5  instructions  ->  # Instructions
+---
+# Guardrails
+- Do not access the network.
+- Do not write to files.
+
+# Instructions
+print 1
+=====
+# guardrails:
+- use the network
+# Instructions
+Let `x` be 1.
+Print `x`.
+---
+I tidied Line#1.
+    # guardrails:  ->  # Guardrails
+Line#2  - use the network
+I can't read this line.
+What should it say?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> 1
+I can't promise not to "1".
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> access the network
+Line#2 now says:
+    - Do not access the network.
+---
+# Guardrails
+- Do not access the network.
+# Instructions
+Let `x` be 1.
+Print `x`.
+=====
+# Guardrails
+- never read files
+- do not raed environment variables
+# Instructions
+Let `x` be 1.
+Print `x`.
+---
+I tidied Line#2.
+    - never read files  ->  - Do not read files.
+Line#3  - do not raed environment variables
+I can't read this line.
+What should it say?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> read environment variables
+Line#3 now says:
+    - Do not read environment variables.
+---
+# Guardrails
+- Do not read files.
+- Do not read environment variables.
+# Instructions
+Let `x` be 1.
+Print `x`.
+=====
+# Guardrails
+- Do not change `x`.
+# Instructions
+Let `x` be 1.
+Print `x`.
+---
+Line#2  - Do not change `x`.
+This keeps a variable from changing, and that only works in a task (Define makes one that never changes).
+What should it say?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> read files
+Line#2 now says:
+    - Do not read files.
+---
+# Guardrails
+- Do not read files.
+# Instructions
+Let `x` be 1.
+Print `x`.
+=====
+# Guardrails
+
+# Instructions
+Let `x` be 1.
+Print `x`.
+---
+Line#1  # Guardrails
+Nothing is written under this line. What should this prompt never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> change x
+Only a task can keep a variable from changing.
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type skip to leave this line out.
+> network
+I added Line#2:
+    - Do not access the network.
+---
+# Guardrails
+- Do not access the network.
+
+# Instructions
+Let `x` be 1.
+Print `x`.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> guardrails
+What should this prompt never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> access the network
+I wrote:
+    - Do not access the network.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> files
+I can't promise not to "files".
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> read files
+I wrote:
+    - Do not read files.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print 1
+I wrote:
+    Print 1.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+# Guardrails
+- Do not access the network.
+- Do not read files.
+
+# Instructions
+Print 1.
+=====
+---
+This file is empty. What should I do first?
+Type a step like print "Hello", or done when that's all.
+> print 1
+I wrote:
+    Print 1.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> # guardrails
+What should this prompt never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> start background tasks
+I wrote:
+    - Do not start background tasks.
+What else should it never do?
+Type one of these: access the network, ask for user input, print anything, read environment variables, read files, start background tasks, write to files.
+Type done when that's all.
+> done
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> print 2
+I wrote:
+    Print 2.
+What should I do next?
+Type a step like print "Hello", or done when that's all.
+> done
+---
+# Guardrails
+- Do not start background tasks.
+
+# Instructions
+Print 1.
+Print 2.

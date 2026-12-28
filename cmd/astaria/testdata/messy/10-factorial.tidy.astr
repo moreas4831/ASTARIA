@@ -1,0 +1,6 @@
+Task: Factorial
+  Inputs: `n`
+  If `n` is equal to 0, return 1.
+  Return $n * Factorial(n - 1)$.
+
+Print $Factorial(5)$.

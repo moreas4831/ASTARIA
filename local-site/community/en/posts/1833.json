@@ -1,0 +1,41 @@
+{
+  "id": "1833",
+  "title": "How We Cut Memory Usage After Moving to Docker",
+  "author": "CodingInsights",
+  "date": "12-07",
+  "time": "09:13",
+  "tags": [
+    "backend",
+    "Docker"
+  ],
+  "views": 201,
+  "body": "Every morning, the first thing I did at work was check our memory usage. Ever since we moved to Docker, the graph had been creeping up a little every day.\n\n💡 One thing to check before you add more servers\n\nInstead of adding servers, our team decided to work on our container settings. Here's what actually worked for us.\n\nFirst, identify exactly which part of your current service is causing the problem.\nNext, adjust the settings to fit the size and traffic of your service.\nRather than changing several values at once, change them one at a time and check the effect.\n\n📉 What changed after a month?\n\nWe're running the same service on the same servers, and memory usage is noticeably lower. We even avoided the cost of scaling up.\n\nIn the end, it all comes down to finding the right settings for your service.",
+  "bold": [
+    "💡 One thing to check before you add more servers",
+    "container settings",
+    "What changed after a month?",
+    "the right settings for your service"
+  ],
+  "comments": [
+    {
+      "author": "hashbrown",
+      "date": "12-07",
+      "time": "09:58",
+      "text": "Which options did you set, and to what values? We've been struggling with this lately too…"
+    },
+    {
+      "author": "paid2scroll",
+      "date": "12-07",
+      "time": "10:21",
+      "reply": true,
+      "text": "the three lines in the middle are identical to the redis post right below this one. that one doesn't say which settings either"
+    },
+    {
+      "author": "hashbrown",
+      "date": "12-07",
+      "time": "10:26",
+      "reply": true,
+      "text": "Oh, I asked the exact same thing down there too lol"
+    }
+  ]
+}

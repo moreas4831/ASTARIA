@@ -1,0 +1,13 @@
+# Who should handle this inquiry?
+
+# Context
+
+## `inquiry`
+> I need a refund for my delivery.
+
+# Skills
+- [support](ClassifyInquiry.astr)
+
+# Instructions
+Let `result` be $support.ClassifyInquiry(inquiry)$.
+Please print $result["category"]$.

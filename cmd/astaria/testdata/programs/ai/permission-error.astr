@@ -1,0 +1,3 @@
+# Simulate a private folder without changing any permissions
+
+Raise PermissionError with "Access to the meeting notes was denied.".

@@ -1,0 +1,4 @@
+# Show the count before it has been initialized
+
+Print `count`.
+Let `count` be 0.

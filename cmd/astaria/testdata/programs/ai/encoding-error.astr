@@ -1,0 +1,7 @@
+# Detect the encoding of the transcript
+
+# References
+- files
+
+# Instructions
+Print $files.readText("transcript.txt", "auto")$.

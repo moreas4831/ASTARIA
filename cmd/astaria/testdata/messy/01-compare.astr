@@ -1,0 +1,4 @@
+if a is greater than b:
+	print "9.9 is bigger than 9.11"
+else:
+	print "9.11 is bigger than 9.9"

@@ -1,0 +1,34 @@
+{
+  "id": "1864",
+  "title": "[Mobile] Removing a bookmark also hides the one below it",
+  "author": "hashbrown",
+  "date": "12-08",
+  "time": "22:40",
+  "tags": [
+    "DevHub",
+    "bug"
+  ],
+  "views": 218,
+  "body": "Environment\nGalaxy S23 / Samsung Internet\n\nSteps to reproduce\n\n1. Bookmark any three or more posts.\n2. In your bookmark list, tap the star on the second post to remove it.\n3. Open the first post, then go back.\n\nExpected behavior\nOnly the second post should disappear from the list.\n\nActual behavior\nThe third post disappears too.\n\nAt first I thought I'd tapped the wrong thing, so I tried a few more times, but it keeps happening.\n\nLuckily, the third post comes back when I refresh, so I don't think the bookmark itself is being deleted.\n\nI can't reproduce it on desktop. Is anyone else seeing this?",
+  "bold": [
+    "Environment",
+    "Steps to reproduce",
+    "Expected behavior",
+    "Actual behavior"
+  ],
+  "comments": [
+    {
+      "author": "frog05",
+      "date": "12-08",
+      "time": "23:05",
+      "text": "Happens on Chrome for Android too. If you refresh right after removing the star, it's fine though. Looks like you have to open another post and come back"
+    },
+    {
+      "author": "hashbrown",
+      "date": "12-08",
+      "time": "23:12",
+      "reply": true,
+      "text": "Oh, you're right. It's fine if I refresh first. Thanks for checking!"
+    }
+  ]
+}

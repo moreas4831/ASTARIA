@@ -1,0 +1,9 @@
+For each `number` from 1 to 100:
+    - If `number` is divisible by 15:
+        - Print "FizzBuzz".
+    - Otherwise, if `number` is divisible by 3:
+        - Print "Fizz".
+    - Otherwise, if `number` is divisible by 5:
+        - Print "Buzz".
+    - Otherwise:
+        - Print `number`.

@@ -1,0 +1,15 @@
+# Sort the numbers in ascending order
+
+# References
+- [combine](Merge.astr)
+
+# Instructions
+
+Given `numbers`:
+
+1. Let `size` be the length of `numbers`.
+2. If `size` is at most 1, return `numbers`.
+3. Let `middle` be $size // 2$.
+4. Let `left` be $MergeSort(numbers[:middle])$.
+5. Let `right` be $MergeSort(numbers[middle:])$.
+6. Return $combine.Merge(left, right)$.
